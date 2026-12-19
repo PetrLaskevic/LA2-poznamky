@@ -11,9 +11,9 @@ https://kam.mff.cuni.cz/~fiala/LA2/412-podobnost.pdf
 ![alt text](image-173.png)
 $[id]_{B,C}$ = matice přechodu od báze $B$ k bázi $C$
 
-To $[f]_{C,C} [id]_{B,C}$ je $f(id(\mathbf u))$
+To $`[f]_{C,C} [id]_{B,C}`$ je $f(id(\mathbf u))$
 
-> Matice přechodu jsou regulární a splňují $[id]_{C,B} = [id]_{B,C}^{-1}$. To vede na koncept podobnosti matic.
+> Matice přechodu jsou regulární a splňují $`[id]_{C,B} = [id]_{B,C}^{-1}`$. To vede na koncept podobnosti matic.
 
 ### Podobné matice
 ![alt text](image-174.png)
@@ -23,7 +23,7 @@ $$\underbrace{\mathbf A}_{\large [f]_{B,B}} =
 \underbrace{\mathbf B}_{\large [f]_{C,C}} \cdot 
 \underbrace{\mathbf R}_{\large [id]_{B,C}}$$
 
-To jest **matice $\mathbf A$, $ \mathbf B$ jsou si podobné, právě když jsou to matice stejného zobrazení, akorát vůči různým bazím**
+To jest **matice $\mathbf A$, $` \mathbf B`$ jsou si podobné, právě když jsou to matice stejného zobrazení, akorát vůči různým bazím**
 - jedná se stále o stejné zobrazení, co s vektory dělá stejnou věc, je je jinak "pojmenováváme" pomocí souřadnic. Proto musí mezi maticemi $A$, $B$ existovat vztah = podobnost.
 
 > (někdy se to definuje jako $A = R \cdot B \cdot R^{-1}$ = pak se jen liší, co přesně je ta matice $R$:
@@ -43,7 +43,7 @@ To jest **matice $\mathbf A$, $ \mathbf B$ jsou si podobné, právě když jsou 
 
 ![alt text](image-178.png)
 
-- to "$\mathbf v \to \mathbf{Rv}$ je **isomorfismus**"
+- to "$`\mathbf v \to \mathbf{Rv}`$ je **isomorfismus**"
 	- $R$ je, že jo $[id]_{B,C}$
 
 	- **= Každému nezávislému vlastnímu vektoru $\mathbf v$ v matici 
@@ -51,7 +51,7 @@ $A$ odpovídá právě jeden nezávislý vlastní vektor $\mathbf{Rv}$ v matici
 $B$.** (viz pozorování)
 		- jak jsme měli o pár řádek výše: "pokud je $\mathbf{v}$ vlastní vektor matice $\mathbf A$, pak $\mathbf{w} = R \mathbf{v}$ je vlastní vektor matice $\mathbf B$ pro stejné vlastní číslo $\lambda$."
 	
-	- **izomorfismus** (= bijektivní lineární zobrazení) je to proto, že matice $\mathbf R $ je regulární (viz věta o charakterizaci izomorfismů (z LA1))
+	- **izomorfismus** (= bijektivní lineární zobrazení) je to proto, že matice $`\mathbf R `$ je regulární (viz věta o charakterizaci izomorfismů (z LA1))
 		- ta věta: **bijektivní zobrazení má inverzní zobrazení - a ta věta říká, že jeho matice je inverzní matice**
 						- dává smysl, protože $f \circ f^{-1} = \text{id}$ odpovídá $R \cdot R^{-1} = I$
 
@@ -94,7 +94,7 @@ ____________________________
 
 > Mezi podobnými maticemi, které přísluší témuž lineárnímu zobrazení se budeme snažit nalézt ty, které mají co nejjednodušší struktury. Ukázka:
 ![alt text](image-182.png)
-> Má $[f]_{E,E} = \begin{pmatrix} 0 & 2 \\ -1 & 3 \end{pmatrix}$ nějaký jednodušší popis?
+> Má $`[f]_{E,E} = \begin{pmatrix} 0 & 2 \\ -1 & 3 \end{pmatrix}`$ nějaký jednodušší popis?
 
 > Tato vlastní čísla a vlastní vektory nám o tomto zobrazení něco říkají. Ve skutečnosti na to samé zobrazení se můžeme dívat tak, že podél osy procházející bodem $\mathbf v_1$ je toto lin. zobrazení fixováno (=žejo vl. číslo $\lambda_1 = 1$). Zatímco podél přímky procházející $\mathbf v_2$ odpovídá toto lin. zobrazení 2násobnému natažení.
 
@@ -107,11 +107,11 @@ ____________________________
 ![alt text](image-184.png)
 
 Definice matice lineárního zobrazení:
-$[f]_{B,B} = \begin{pmatrix}
+$`[f]_{B,B} = \begin{pmatrix}
 \vert & \vert \\
 [f(\mathbf{b}_1)]_B & [f(\mathbf{b}_2)]_B \\
 \vert & \vert
-\end{pmatrix}$, kde $\mathbf{b}_1, \mathbf{b}_2 \in B$ 
+\end{pmatrix}`$, kde $\mathbf{b}_1, \mathbf{b}_2 \in B$ 
 
 A v pozorování se říká, co když nějaký $\mathbf{b}_i$ je vlastní vektor.
 
@@ -150,7 +150,7 @@ $$[f]_{B,B} = \begin{pmatrix}
 \vert & & \vert & \vert & & \vert
 \end{pmatrix}$$
 
-Prvních $k$ sloupců nenulové prvky má pouze na diagonále. Když budeme počítat charakteristický polynom $p_{[f]_{B,B}} = \det([f]_{B,B} - xI)$, tak prvních $k$ sloupců $[f]_{B,B} - xI$ bude mít na nenulové prvky pouze na diagonále, a to $\lambda - x$.
+Prvních $k$ sloupců nenulové prvky má pouze na diagonále. Když budeme počítat charakteristický polynom $`p_{[f]_{B,B}} = \det([f]_{B,B} - xI)`$, tak prvních $k$ sloupců $[f]_{B,B} - xI$ bude mít na nenulové prvky pouze na diagonále, a to $\lambda - x$.
 
 **proč $(\lambda - x)^k$ dělí char. polynom $[f]_{B,B}$**
 
@@ -186,7 +186,7 @@ Když pak počítáme determinant, tak do výsledku se započítají (budou nenu
 
 Tedy:
 
-$p_{[f]_{B,B}} = \det([f]_{B,B} - xI) = (\lambda-x)^k \cdot \det(\mathbf{C} - x\mathbf{I})$
+$`p_{[f]_{B,B}} = \det([f]_{B,B} - xI) = (\lambda-x)^k \cdot \det(\mathbf{C} - x\mathbf{I})`$
 
 <details>
 <summary>Btw, Obecný důkaz výpočtu determinantu blokových matic</summary>
@@ -212,7 +212,7 @@ Tedy $(\lambda-x)^k$ skutečně dělí $p_{[f]_{B,B}}$.
 
 			př.:
 
-			$\begin{pmatrix} 
+			$`\begin{pmatrix} 
 			\vdots \\
 			{*} \\ \hline
 			\lambda \\ \hline
@@ -223,13 +223,13 @@ Tedy $(\lambda-x)^k$ skutečně dělí $p_{[f]_{B,B}}$.
 			\leftarrow \text{řádek } k \\
 			\leftarrow \text{řádek } k+1 \text{ (DIAGONÁLA)} \\
 			\leftarrow \text{řádek } k+2 
-			\end{matrix}$
+			\end{matrix}`$
 
 			ale nemusí, záleží na zobrazení $f$, proto je tam to **algebraická násobnost $\ge k$** 
 			
 			= těch $k$ už je zaručeno těmi prvními $k$ sloupci, a případné $\lambda$ v dalších je jen příjemný bonus
 
-No a tedy **algebraická násobnost $\ge k$**  platí pro $[f]_{B,B}$, ale i pro $A$, protože jsou si $A$ a $[f]_{B,B}$ podobné, a tedy mají stejný charakteristický polynom
+No a tedy **algebraická násobnost $\ge k$**  platí pro $`[f]_{B,B}`$, ale i pro $`A`$, protože jsou si $`A`$ a $`[f]_{B,B}`$ podobné, a tedy mají stejný charakteristický polynom
 
 > Upozorňuji, že tato věta dává pouze nerovnost, protože se může stát, že geometrická násobnost je ostře menší než algebraická násobnost, což si ukážeme na ukázce:
 
@@ -262,7 +262,7 @@ Důkaz:
 
 	> součin $AR$ odpovídá součinu $RD$
 
-	$\underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot \underbrace{\mathbf R}_{\large [id]_{C,E}} = \underbrace{\mathbf R}_{\large [id]_{C,E}} \cdot \underbrace{\mathbf D}_{\large [f]_{C,C}}$
+	$`\underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot \underbrace{\mathbf R}_{\large [id]_{C,E}} = \underbrace{\mathbf R}_{\large [id]_{C,E}} \cdot \underbrace{\mathbf D}_{\large [f]_{C,C}}`$
 
 	kde $C$ je báze vlastních vektorů
 
@@ -281,14 +281,14 @@ Důkaz:
 		- tomu můžeme vyhovět tak, že matice $D$ bude mít na hlavní diagonále vždy $\lambda_i$ a jinde nuly
 
 	Skutečně tedy jsme našli $D$, která vyhoví $AR = RD$.
-	Tvar $AR = RD$ můžeme převést na tvar, kterým se běžně definuje "$A$ je podobná $D$" vynásobením zprava $R^{-1}$:
+	Tvar $AR = RD$ můžeme převést na tvar, kterým se běžně definuje "$`A`$ je podobná $D$" vynásobením zprava $R^{-1}$:
 
 	![alt text](image-190.png)
 
 	**JINÝMI SLOVY:**
 
 	Chceme zjistit, jak vypadá matice zobrazení vůči bázi 
-	$C = \{\mathbf v_1, \dots, \mathbf v_n\}$. Označme ji 
+	$`C = \{\mathbf v_1, \dots, \mathbf v_n\}`$. Označme ji 
 	$D = [f]_{C,C}$.
 	Podle definice matice zobrazení platí, že její sloupce jsou souřadnice obrazů bázových vektorů vyjádřené v téže bázi.
 	Vezměme první bázový vektor 
@@ -300,11 +300,13 @@ Důkaz:
 	$C$: Jak zapíšeme $\lambda_1 \mathbf v_1$ pomocí vektorů 
 	$\mathbf v_1, \mathbf v_2, \dots, \mathbf v_n$?
 
-	$$\lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n$$
+	```math
+	\lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n
+	```
 
 	První sloupec 
 	$D$: Jsou to právě ty koeficienty: 
-	$\begin{pmatrix} \lambda_1 \\ 0 \\ \vdots \\ 0 \end{pmatrix}$.
+	$`\begin{pmatrix} \lambda_1 \\ 0 \\ \vdots \\ 0 \end{pmatrix}`$.
 
 	Když to samé uděláme pro 
 	$i$-tý vektor 
@@ -320,7 +322,7 @@ Důkaz:
 	$i$-tého řádku, kde bude 
 	$\lambda_i$.
 
-	$D = \begin{pmatrix} \lambda_1 & 0 & \dots & 0 \\ 0 & \lambda_2 & \dots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \dots & \lambda_n \end{pmatrix}$
+	$`D = \begin{pmatrix} \lambda_1 & 0 & \dots & 0 \\ 0 & \lambda_2 & \dots & 0 \\ \vdots & \vdots & \ddots & \vdots \\ 0 & 0 & \dots & \lambda_n \end{pmatrix}`$
 
 	**A to je přesně to naše předchozí pozorování**:
 
@@ -349,13 +351,13 @@ Důkaz:
 
 	Podívejme se na $AR = RD$ znovu po sloupcích (viz ten obrázek). V tuto chvíli o sloupcech matice $R$ nic nevíme, kromě toho, že jsou lineárně nezávislé, protože matice $R$ je regulární. Označme si ty sloupce $\mathbf v_1, \dots, \mathbf v_n$.
 
-	$A \cdot R = \begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix}$
+	$`A \cdot R = \begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix}`$
 
-	$R \cdot D = \begin{pmatrix} | & | & & | \\ d_{1,1} \mathbf v_1 & d_{2,2} \mathbf v_2 & \dots & d_{n,n} \mathbf v_n \\ | & | & & | \end{pmatrix}$
+	$`R \cdot D = \begin{pmatrix} | & | & & | \\ d_{1,1} \mathbf v_1 & d_{2,2} \mathbf v_2 & \dots & d_{n,n} \mathbf v_n \\ | & | & & | \end{pmatrix}`$
 
 	$AR = RD$
 
-	$\begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix} = \begin{pmatrix} | & | & & | \\ d_{1,1} \mathbf v_1 & d_{2,2} \mathbf v_2 & \dots & d_{n,n} \mathbf v_n \\ | & | & & | \end{pmatrix}$
+	$`\begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix} = \begin{pmatrix} | & | & & | \\ d_{1,1} \mathbf v_1 & d_{2,2} \mathbf v_2 & \dots & d_{n,n} \mathbf v_n \\ | & | & & | \end{pmatrix}`$
 
 	$A \mathbf v_i =  d_{i,i} \mathbf v_i$ je definice toho, že $\mathbf v_i$ je vlastní vektor.
 	Takže všechny naše vektory $\mathbf v_1, \dots, \mathbf v_n$ jsou vlastní vektory, a, jak už víme z regularity $R$ jsou lineárně nezávislé. Máme $n$ lineárně nezávislých vektorů = všechno co potřebujeme pro sestavení báze prostoru $T^n$.
@@ -373,7 +375,7 @@ Důkaz:
 >
 > ![alt text](image-198.png)
 
-Ten rozklad na lineární faktory (závorky typu $(x - \lambda)$) je nezbytný, protože vlastní čísla musí existovat v daném číselném oboru. (**=aby jich bylo dost**, tj. $r_1 + \dots + r_k = n$) 
+Ten rozklad na lineární faktory (závorky typu $`(x - \lambda)`$) je nezbytný, protože vlastní čísla musí existovat v daném číselném oboru. (**=aby jich bylo dost**, tj. $r_1 + \dots + r_k = n$) 
 
 <details>
 <summary>Vysvětlení proč</summary>
@@ -413,7 +415,11 @@ $A$ je diagonalizovatelná $\iff$ prostor $T^n$ má bázi z vlastních vektorů 
 
 Tu bázi má právě tehdy, když má $n$ nezávislých vl. vektorů.
 
-Zbývá ukázat, že $$\forall i: \text{geometrická násobnost vl. č. } \lambda_i = \text{algebraická násobnost vl. č.} \lambda_i$$ ukazuje stejnou věc.
+Zbývá ukázat, že
+```math
+\forall i: \text{geometrická násobnost vl. č. } \lambda_i = \text{algebraická násobnost vl. č.} \lambda_i
+```
+ukazuje stejnou věc.
 
 Měli jsme už větu, že pro každé vl. č. je jeho geometrická násobnost $\le$ jeho algebraické násobnosti.
 
@@ -423,7 +429,11 @@ Jinými slovy:
 
 **geometrická násobnost** = kolik nezávislých vlastních vektorů *skutečně* dokážeme k tomuto číslu nalézt.
 
-A když stanovíme podmínku jako $$\forall i: r_i = \text{geometrická násobnost vl. č. } \lambda_i$$, a $r_1 + \dots + r_k = n$, tak skutečně $\sum \text{geom. nás.} = \text{počet lin. nezávislých vl. vektorů} = n$
+A když stanovíme podmínku jako
+```math
+\forall i: r_i = \text{geometrická násobnost vl. č. } \lambda_i
+```
+, a $r_1 + \dots + r_k = n$, tak skutečně $\sum \text{geom. nás.} = \text{počet lin. nezávislých vl. vektorů} = n$
 
 A když je LN vlastních vektorů $n$, tak z nich dokážeme zcela určitě sestavi bázi prostoru $T^n$, tedy $A$ je určitě diagonalizovatelná.
 
@@ -573,16 +583,18 @@ Vysvětlení ukázky
 
 </summary>
 
-> inverzní matice k této matici $R$ je rovna hermitovské transpozici $R$ (=$R$ je unitární), a dokonce v tomto konkrétním případě dostáváme tutéž matici
+> inverzní matice k této matici $`R`$ je rovna hermitovské transpozici $R$ (=$R$ je unitární), a dokonce v tomto konkrétním případě dostáváme tutéž matici
 
 **Jak vznikla, co je zač $R$:**
 
 Podle věty $D$ = $R^{-1}AR$ je diagonální
 
-$$\underbrace{\mathbf D}_{\large [f]_{B,B}} = 
+```math
+\underbrace{\mathbf D}_{\large [f]_{B,B}} =
 \underbrace{\mathbf R^{-1}}_{\large [id]_{E,B}} \cdot 
 \underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot 
-\underbrace{\mathbf R}_{\large [id]_{B,E}}$$
+\underbrace{\mathbf R}_{\large [id]_{B,E}}
+```
 
 A viz
 
@@ -597,11 +609,13 @@ A viz
 
 $R$ je $[id]_{B,E}$, proto "je složena z vhodných vlastních vektorů příslušných vlastním číslům", tj:
 
-$$R = [id]_{B,E} = \begin{pmatrix}
-\vert & \vert \\
-[\text{id}(\mathbf{b}_1)]_E & [\text{id}(\mathbf{b}_2)]_E \\
+```math
+R = [id]_{B,E} = \begin{pmatrix}
 \vert & \vert
-\end{pmatrix}$$
+\\ [\text{id}(\mathbf{b}_1)]_E & [\text{id}(\mathbf{b}_2)]_E
+\\ \vert & \vert
+\end{pmatrix}
+```
 
 Tj. lineárně nezávislé vlastní vektory jsou sloupce $R$.
 
@@ -609,14 +623,14 @@ Akorát teda ne ledajaké, ale takové, aby pro každý platilo $\mathbf b_i^H \
 
 Matice $R$ vznikla takto:
 
-pro $\lambda = 3$ je vl. vektor $\begin{pmatrix} 1 \\ 1-i \end{pmatrix}$
+pro $\lambda = 3$ je vl. vektor $`\begin{pmatrix} 1 \\ 1-i \end{pmatrix}`$
 
-pro $\lambda = 0$ je vl. vektor $\begin{pmatrix} 1+i \\ -1 \end{pmatrix}$
+pro $\lambda = 0$ je vl. vektor $`\begin{pmatrix} 1+i \\ -1 \end{pmatrix}`$
 
 
-$\begin{pmatrix} 1 \\ 1-i \end{pmatrix}^H = \begin{pmatrix} 1 & 1+i \end{pmatrix}$
+$`\begin{pmatrix} 1 \\ 1-i \end{pmatrix}^H = \begin{pmatrix} 1 & 1+i \end{pmatrix}`$
 
-$\begin{pmatrix} 1 & 1+i \end{pmatrix} \cdot \begin{pmatrix} 1 \\ 1-i \end{pmatrix} = 3$
+$`\begin{pmatrix} 1 & 1+i \end{pmatrix} \cdot \begin{pmatrix} 1 \\ 1-i \end{pmatrix} = 3`$
 
 => chceme to vynásobit $\frac 1 3$, a protože $^H$ se vyrábí z toho pův. vektoru, tak je ho třeba vynásobit $\frac{1}{\sqrt{3}}$
 
@@ -675,10 +689,10 @@ $(n-1) \times (n-1)$ už víme, že její **vlastní čísla jsou reálná**"
 
 			![alt text](image-223.png)
 			- **důležité:** $A_{n-1}$ je hermitovská
-				- tedy i součin s unitární maticí $R^{-1}_{n-1}$ a unitární maticí $R_{n-1}$ je hermitovský:
+				- tedy i součin s unitární maticí $`R^{-1}_{n-1}`$ a unitární maticí $`R_{n-1}`$ je hermitovský:
 					tj. chceme ukázat:
 
-					matice $C$ je hermitovská, tj. $C = C^H$, kde $C = R^{-1}_{n-1} A_{n-1} R_{n-1}$
+					matice $C$ je hermitovská, tj. $C = C^H$, kde $`C = R^{-1}_{n-1} A_{n-1} R_{n-1}`$
 
 					pro přehlednost odeberu dolní indexy:
 
@@ -724,7 +738,7 @@ $(a_{11})(1) = (1)(a_{11})$
 
 A vlastní číslo $A$ je přímo to jediné číslo v matici (že jo $A \mathbf v = \lambda \mathbf v$), které je zároveň na hlavní diagonále, a proto je realné.
 
-> protože jde o komplexní matici, víme, že těleso (=$\mathbb{C}$) je algebraicky uzavřené, tzn. charakteristický polynom má alespoň $1$ kořen (protože má stupeň $\ge 1$, a tzn., že komplexní matice má alespoň $1$ vlastní číslo $\lambda$, kterému odpovídá nějaký vlastní vektor $\mathbf v$)
+> protože jde o komplexní matici, víme, že těleso (=$`\mathbb{C}`$) je algebraicky uzavřené, tzn. charakteristický polynom má alespoň $1$ kořen (protože má stupeň $\ge 1$, a tzn., že komplexní matice má alespoň $1$ vlastní číslo $\lambda$, kterému odpovídá nějaký vlastní vektor $\mathbf v$)
 >
 > ![alt text](image-227.png)
 
@@ -850,7 +864,7 @@ $$\underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot \underbrace{\mathbf R}_{\large
 
 Teď využijeme předpokladu $AR = R J_{\lambda}$, podíváme se na to po sloupcích
 
-$A \cdot R = \begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix}$
+$`A \cdot R = \begin{pmatrix} | & | & & | \\ A \mathbf v_1 & A \mathbf v_2 & \dots & A \mathbf v_n \\ | & | & & | \end{pmatrix}`$
 
 Takže pro 1. sloupec máme $A \mathbf v_1 = \lambda \mathbf v_1 \implies$ $A \mathbf v_1 - \lambda I \mathbf v_1 = \mathbf 0 \implies (A - \lambda I) \mathbf v_1 = \mathbf 0$. Atd. pro ostatní:
 
@@ -892,7 +906,7 @@ Celkově tedy:
 >![alt text](image-252.png)
 
 > Jak pro matici tak i pro lineární zobrazení se uvedené vztahy dají zapsat pomocí jádra.
-> (Rovnost $(A - \lambda I)^i \mathbf v_i = \mathbf 0$ neříká nic jiného, než že vektor $\mathbf v_i$ náleží jádru $i$-té mocniny matice $(A - \lambda I)$)
+> (Rovnost $(A - \lambda I)^i \mathbf v_i = \mathbf 0$ neříká nic jiného, než že vektor $\mathbf v_i$ náleží jádru $i$-té mocniny matice $`(A - \lambda I)`$)
 > ![alt text](image-253.png)
 - viz def. jádra = množina vektorů takových, že platí ta rovnost
 

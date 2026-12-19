@@ -103,8 +103,10 @@ $$||t\mathbf u|| := \sqrt{\langle t \mathbf u | t \mathbf u \rangle} = \sqrt{t \
 #### Geometrická interpretace normy
 ![alt text](image-270.png)
 
-$$-2 \| \mathbf{u} \| \cdot \| \mathbf{v} \| \cos \varphi =
-    - \langle \mathbf u | \mathbf v \rangle - \langle \mathbf v | \mathbf u \rangle$$
+```math
+-2 \| \mathbf{u} \| \cdot \| \mathbf{v} \| \cos \varphi =
+    - \langle \mathbf u | \mathbf v \rangle - \langle \mathbf v | \mathbf u \rangle
+```
 
 Jsme na $\reals^n$, komplexně sdružené číslo k realnému číslu je realné číslo, tj. máme komutativitu:
 $- \langle \mathbf u | \mathbf v \rangle - \langle \mathbf v | \mathbf u \rangle = -2 \langle \mathbf u | \mathbf v \rangle$
@@ -178,11 +180,15 @@ $\sum u_i \cdot \overline{v_i}$. Protože
 $v_i = 1$, tak 
 $\overline{1} = 1$.
 
-$$\langle \boldsymbol{u} \mid \boldsymbol{v}\rangle = u_1 \cdot 1 + u_2 \cdot 1 + \dots + u_n \cdot 1 = \sum_{i=1}^n u_i$$
+```math
+\langle \boldsymbol{u} \mid \boldsymbol{v}\rangle = u_1 \cdot 1 + u_2 \cdot 1 + \dots + u_n \cdot 1 = \sum_{i=1}^n u_i
+```
 
 Když na to aplikujeme tu absolutní hodnotu z, máme levou stranu:
 
-$$\left| \sum_{i=1}^n u_i \right| = |\langle \boldsymbol{u} \mid \boldsymbol{v} \rangle |$$
+```math
+\left| \sum_{i=1}^n u_i \right| = |\langle \boldsymbol{u} \mid \boldsymbol{v} \rangle |
+```
 
 Pak aplikujeme Cauchyho-Schwarzovu větu.
 
@@ -390,7 +396,7 @@ $$r \langle \mathbf v | \mathbf u \rangle + il \langle \mathbf v | \mathbf u \ra
 	- $\mathbf v = p_B(\mathbf u) - \mathbf w$
 	- $|| \mathbf u - \mathbf v || = ||\mathbf z + p_B(\mathbf u) - p_B(\mathbf u) + \mathbf w||$
 
-- skal. součin  $\langle \mathbf w | \mathbf w \rangle$ je $ > 0$, protože $\mathbf w$ je netriviální vektor, protože lib. námi zvolený $\mathbf v$ je jiný než $p_B(\mathbf v)$
+- skal. součin  $\langle \mathbf w | \mathbf w \rangle$ je $` > 0`$, protože $\mathbf w$ je netriviální vektor, protože lib. námi zvolený $\mathbf v$ je jiný než $p_B(\mathbf v)$
 
 > ![alt text](image-305.png)
 >
@@ -464,13 +470,13 @@ Gram-Schmidtova ortonormalizace záleží na pořadí zpracování vektorů = po
 ![alt text](image-319.png)
 - tj. chceme-li ověřit, že délka je $1$, tak to vyjde: 
 
-	druhé rovnítko = linearita normy vůči skalárnímu násobku (= můžeme z normy vytknout $\frac{1}{\|\mathbf c_i\|}$) =vychází z linearity skal. součinu:
+	druhé rovnítko = linearita normy vůči skalárnímu násobku (= můžeme z normy vytknout $`\frac{1}{\|\mathbf c_i\|}`$) =vychází z linearity skal. součinu:
 
-	$\displaystyle{\|\mathbf d_i\| := \sqrt{\langle \mathbf d_i \mid  \mathbf d_i \rangle} = \sqrt{\left\langle \frac{1}{\| \mathbf c_i\|} \mathbf c_i \mathrel{\Big|} \frac{1}{\|\mathbf c_i\|} \mathbf c_i \right\rangle}}$
+	$`\displaystyle{\|\mathbf d_i\| := \sqrt{\langle \mathbf d_i \mid  \mathbf d_i \rangle} = \sqrt{\left\langle \frac{1}{\| \mathbf c_i\|} \mathbf c_i \mathrel{\Big|} \frac{1}{\|\mathbf c_i\|} \mathbf c_i \right\rangle}}`$
 
-	Ze skalárního součinu pod odmocninou můžeme vytknout jak z první tak z druhé složky, z té druhé sice (jsme-li v $\mathbb{C}$) komplexně sdružené číslo, ale to se nijak neprojeví, protože $\frac{1}{\|c_i\|}$ je vždy realné.
+	Ze skalárního součinu pod odmocninou můžeme vytknout jak z první tak z druhé složky, z té druhé sice (jsme-li v $\mathbb{C}$) komplexně sdružené číslo, ale to se nijak neprojeví, protože $`\frac{1}{\|c_i\|}`$ je vždy realné.
 
-	$\displaystyle{= \sqrt{\frac{1}{\|\mathbf c_i\|} \cdot \frac{1}{\|\mathbf c_i\|} \langle \mathbf c_i \mid \mathbf c_i \rangle} = \sqrt{\frac{1}{\|\mathbf c_i\|^2} \cdot \|\mathbf c_i\|^2} = \frac{1}{\|\mathbf c_i\|} \|\mathbf c_i\|}$
+	$`\displaystyle{= \sqrt{\frac{1}{\|\mathbf c_i\|} \cdot \frac{1}{\|\mathbf c_i\|} \langle \mathbf c_i \mid \mathbf c_i \rangle} = \sqrt{\frac{1}{\|\mathbf c_i\|^2} \cdot \|\mathbf c_i\|^2} = \frac{1}{\|\mathbf c_i\|} \|\mathbf c_i\|}`$
 
 > Pro úplnost je třeba ještě uvést, že v každé iteraci tohoto algoritmu se nám zachovává prostor, který je generován prvními $i$-vektory
 >
@@ -537,15 +543,21 @@ Jinými slovy:
 
 		Důvody (LA1):
 
-		$$\dim(R_A) = \dim(S_A) = \operatorname{rank}(A) = \operatorname{rank}(A^T)$$
+		```math
+		\dim(R_A) = \dim(S_A) = \operatorname{rank}(A) = \operatorname{rank}(A^T)
+		```
 
 		---
 
-		$$A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})$$
+		```math
+		A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})
+		```
 
 		---
 
-		$$\operatorname{rank}(A) = \operatorname{rank}(A')$$
+		```math
+		\operatorname{rank}(A) = \operatorname{rank}(A')
+		```
 
 		- elementární úpravy nemění dimenzi řádkového prostoru.	
 			- dimenze řádkového prostoru je rovna dimenzi sloupcového prostoru (protože př. $\det A = \det A^T$ - tedy buď obě jsou singulární (rank < n), anebo regulární (rank = n))
@@ -557,7 +569,9 @@ Jinými slovy:
 
 	V algoritmu Grama-Schmidta v každém kroku počítáme:
 
-	$$\mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\| \mathbf c_i\|}$$
+	```math
+	\mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\| \mathbf c_i\|}
+	```
 
 	Protože jsou řádky matice 
 	$A$ lineárně nezávislé (matice je regulární), vektor 
@@ -566,7 +580,7 @@ Jinými slovy:
 	Díky tomu je vektor 
 	$\mathbf c_i$ vždy nenulový (
 	$\mathbf c_i \neq 0$), a tedy jeho norma je ostře kladná: 
-	$\|\mathbf c_i\| > 0$.
+	$`\|\mathbf c_i\| > 0`$.
 	Můžeme jím bezpečně dělit a nikdy nedojde k dělení nulou.
 
 	(Kdyby matice nebyla regulární, nějaký vektor 
@@ -592,7 +606,7 @@ Matice elementárních úprav (viz v rovnicích tzv. ekvivalentní úpravy) jsou
 
 $L$ = úpravy, které je potřeba provést na $Q$, abychom dostali $A$
 
-$L^{-1} $ = úpravy, které je potřeba provést na $A$, abychom dostali $Q$
+$`L^{-1} `$ = úpravy, které je potřeba provést na $A$, abychom dostali $Q$
 
 ### QR rozklad
 > Jako bezprostřední důsledek dostáváme větu:
@@ -602,7 +616,7 @@ $L^{-1} $ = úpravy, které je potřeba provést na $A$, abychom dostali $Q$
 Důkaz: 
 
 Víme, že libovolná komplexní regulární matice $A$ má $LQ$ rozklad.
-Dále víme, že $A^T$ je též regulární (protože př. $\det A = \det A^T$, a nebo protože $\dim(R_A) = \dim(S_A)$). 
+Dále víme, že $A^T$ je též regulární (protože př. $\det A = \det A^T$, a nebo protože $`\dim(R_A) = \dim(S_A)`$). 
 
 Tzn. $A^T$ má též $LQ$ rozklad, tj. $A^T = LQ$
 
@@ -631,7 +645,9 @@ ________
 
 Tohle: 
 
-$$\mathbf b_i = \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j + \|\mathbf c_i\| \mathbf d_i$$
+```math
+\mathbf b_i = \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j + \|\mathbf c_i\| \mathbf d_i
+```
 
 jde vysvětlit pomocí:
 
@@ -699,7 +715,7 @@ A nebo se vyhnout i té konvenci s nechť, a nechat se unést kvantifikátory (b
 
 $\forall \mathbf u, \mathbf w \in \mathbf U: \quad \big( \mathbf u \in V^\perp \land \mathbf w \in V^\perp \big) \implies \big( \forall \mathbf v \in V: \langle \mathbf u + \mathbf w \mid \mathbf v \rangle = \langle \mathbf u \mid \mathbf v \rangle + \langle \mathbf w \mid \mathbf v \rangle = 0 + 0 = 0 \big) \implies \mathbf u + \mathbf w \in V^\perp$
 ___
-$\forall \mathbf u \in \mathbf U, \, \forall t \in T: \quad \mathbf u \in V^\perp \implies \big( \forall \mathbf v \in V: \langle t \mathbf u \mid \mathbf v \rangle = t \langle \mathbf u \mid \mathbf v \rangle = t \cdot 0 = 0 \big) \implies t \mathbf u \in V^\perp$
+$`\forall \mathbf u \in \mathbf U, \, \forall t \in T: \quad \mathbf u \in V^\perp \implies \big( \forall \mathbf v \in V: \langle t \mathbf u \mid \mathbf v \rangle = t \langle \mathbf u \mid \mathbf v \rangle = t \cdot 0 = 0 \big) \implies t \mathbf u \in V^\perp`$
 ____
 
 ![alt text](image-330.png)
@@ -805,9 +821,12 @@ To znamená, že $\mathbf w$ patří do lineárního obalu $C$. Předtím jsme �
 
 > V tuto chvíli jsme ve skutečnosti ukázali i 2. z inkluzí, čili množina $C$ generuje ortogonální doplněk prostoru $V$.
 
-- že jo $$\forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l$$
+- že jo
+  ```math
+  \forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l
+  ```
 
-každý $\mathbf w$ je dán právě lineární kombinací vektorů z $C$, tzn. $C$ je dokonce báze $ V^\perp$ (ty vektory jsou LN). Tj. $\text{span } C = V^\perp$
+každý $\mathbf w$ je dán právě lineární kombinací vektorů z $C$, tzn. $C$ je dokonce báze $` V^\perp`$ (ty vektory jsou LN). Tj. $\text{span } C = V^\perp$
 
 > Nyní už je jednoduché důkaz dokončit:
 >
@@ -831,12 +850,16 @@ Na tohle, aby to bylo zcela zřejmé, provedeme kus důkazu, který jsme už pro
 
 	a protože $\text{span}(B) \subseteq U$, tak:
 
-	$$\text{span } B \subseteq (\text{span } C)^\perp$$
+	```math
+	\text{span } B \subseteq (\text{span } C)^\perp
+	```
 
 	substitujeme
 	(už jsme dokázali $\text{span } C = V^\perp$):
 
-	$$V \subseteq (V^\perp)^\perp$$
+	```math
+	V \subseteq (V^\perp)^\perp
+	```
 
 ___
 
@@ -872,7 +895,10 @@ $$\mathbf x = \langle \mathbf x \mid \mathbf b_1 \rangle \mathbf b_1 + \dots + \
 
 		> > V tuto chvíli jsme ve skutečnosti ukázali i 2. z inkluzí, čili množina $C$ generuje ortogonální doplněk prostoru $V$.
 
-		> - že jo $$\forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l$$
+		> - že jo
+		>   ```math
+		>   \forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l
+		>   ```
 ____
 
 > V příštích přednáškách se budeme zabývat maticemi, které se skalárním součinem úzce souvisejí. Těmto maticím se říká pozitivně definitní.

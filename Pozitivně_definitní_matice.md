@@ -55,7 +55,7 @@ $$\langle \mathbf u | \mathbf v \rangle = \left\langle \sum_{j=1}^n c_j \mathbf 
 
 - výsledkem skal. součinu je jedno číslo, součet je komutativní, proto změna pořadí sum ničemu nevadí, projdeme stejné prvky, ale v jiném pořadí
 
-$a_{i,j} := \langle \mathbf b_i |\mathbf b_j \rangle$, tj. $a_{j,i} := \langle \mathbf b_j |\mathbf b_i \rangle$, a $(A^{\mathrm{T}})_{i,j} = a_{j,i}$, součin v tělese komutativní:
+$a_{i,j} := \langle \mathbf b_i |\mathbf b_j \rangle$, tj. $a_{j,i} := \langle \mathbf b_j |\mathbf b_i \rangle$, a $`(A^{\mathrm{T}})_{i,j} = a_{j,i}`$, součin v tělese komutativní:
 
 $$\sum_{i=1}^n \sum_{j=1}^n c_j \bar{d}_i \langle \mathbf b_j |\mathbf b_i \rangle = \sum_{i=1}^n \sum_{j=1}^n \bar{d}_i \cdot (A^{\mathrm{T}})_{i,j} \cdot c_j $$
 
@@ -72,49 +72,69 @@ To Gramova matice splňuje $\langle \mathbf u | \mathbf v \rangle = [ \mathbf v 
 
 Odvoďme si nejdřív obecný vzorec pro tento maticový součin:
 
-$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+```math
+\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})
+```
 
 Označme si:
 - řádek délky $n$: $\mathbf d = (\bar{d}_1 \ \dots \ \bar{d}_n)$
 - tu matici $n \times n$: $B$
-- sloupec délky $n$: $\mathbf c = \begin{pmatrix} c_1 \\ \vdots \\ c_n \end{pmatrix}$
+- sloupec délky $n$: $`\mathbf c = \begin{pmatrix} c_1 \\ \vdots \\ c_n \end{pmatrix}`$
 
 Součin
 
 
-$$(\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+```math
+(\text{matice } n \times n) \times (\text{sloupec délky $n$})
+```
 
 výsledek $B \mathbf c$ je vektor, $i$-tá složka je:
 
-$$(B \mathbf c)_{i} = \sum_{j=1}^n b_{i,j} \cdot c_j$$
+```math
+(B \mathbf c)_{i} = \sum_{j=1}^n b_{i,j} \cdot c_j
+```
 
 Tedy:
 
-$$B \mathbf c = \begin{pmatrix} (B \mathbf c)_1 \\ \vdots \\ (B \mathbf c)_n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \\ \vdots \\ \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}$$
+```math
+B \mathbf c = \begin{pmatrix} (B \mathbf c)_1 \\ \vdots \\ (B \mathbf c)_n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \\ \vdots \\ \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}
+```
 
 Součin
 
-$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+```math
+\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})
+```
 
-$$(\bar{d}_1 \ \dots \ \bar{d}_n) \cdot 
+```math
+(\bar{d}_1 \ \dots \ \bar{d}_n) \cdot
 \begin{pmatrix}
-\displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \\
-\vdots \\
-\displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j
+\displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j
+\\ \vdots
+\\ \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j
 \end{pmatrix}
-= \bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j$$
+= \bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j
+```
 
-$$\bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j  + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j = \sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right)$$
+```math
+\bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j  + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j = \sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right)
+```
 
-$$\sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right) = \sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)$$
+```math
+\sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right) = \sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)
+```
 
-$$\sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)$$
+```math
+\sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)
+```
 
 A to už je velmi podobné výrazu na obrázku - akorát oproti němu mám prohozený význam proměnných $i$ a $j$,jelikož na obrázku je $\bar{d}_j$ a já mám $\bar{d}_i$, stejně tak na obrázku je $c_i$ a já mám $c_j$.
 
 To můžu jednoduše změnit:
 
-$$\sum_{j=1}^n \left(  \sum_{i=1}^n \bar{d}_j b_{j,i} \cdot c_i \right)$$
+```math
+\sum_{j=1}^n \left(  \sum_{i=1}^n \bar{d}_j b_{j,i} \cdot c_i \right)
+```
 
 A nyní stačí jen prohodit vnější a vnitřní sumu - to můžeme udělat, i tak projdeme všechny prvky, ale v jiném pořadí, součet je komutativní, pohoda
 - stejně jako dva vnořené `for` cykly můžeme prohodit a projde to stejné prvky, tj.
@@ -142,7 +162,9 @@ for j in range(n):
 </tr>
 </table>
 
-$$\sum_{i=1}^n \sum_{j=1}^n \bar{d}_j b_{j,i} \cdot c_i $$
+```math
+\sum_{i=1}^n \sum_{j=1}^n \bar{d}_j b_{j,i} \cdot c_i
+```
 
 Z toho už je vidět, proč je tam $A^T$ (že jo $A^T := a_{j,i}$)
 
@@ -192,7 +214,9 @@ $\vec{0}$.
 
 Předpokládejme pro spor, že by platilo:
 
-$$A\vec{x} = \vec{0}$$
+```math
+A\vec{x} = \vec{0}
+```
 
 
 Protože je matice 
@@ -200,16 +224,22 @@ $A$ regulární, existuje její inverzní matice
 $A^{-1}$. Vynásobíme obě strany rovnice zleva maticí 
 $A^{-1}$:
 
-$$A^{-1}(A\vec{x}) = A^{-1}\vec{0}$$
+```math
+A^{-1}(A\vec{x}) = A^{-1}\vec{0}
+```
 
 
 Na levé straně se 
 $A^{-1}A$ změní na jednotkovou matici 
 $I$:
 
-$$I\vec{x} = \vec{0}$$
+```math
+I\vec{x} = \vec{0}
+```
 
-$$\vec{x} = \vec{0}$$
+```math
+\vec{x} = \vec{0}
+```
 
 
 To je ale spor s naším původním předpokladem, že 
@@ -270,67 +300,68 @@ Z té blokové matice si můžeme uvědomit, jaké tvary musí mít $A$ a $B$ = 
 - $A \in \mathbb{C}^{n \times m}$ 
 - $B \in \mathbb{C}^{m \times n}$
 
-$\mathbf w^{\mathrm{H}} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w = \begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n & \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \begin{pmatrix} v_1 \\ \vdots \\ v_n \\ u_1 \\ \vdots \\u_m  \end{pmatrix}$
+$`\mathbf w^{\mathrm{H}} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w = \begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n & \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \begin{pmatrix} v_1 \\ \vdots \\ v_n \\ u_1 \\ \vdots \\u_m  \end{pmatrix}`$
 
 
 Vyhodnotme si první část:
 
-$$\begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n & \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \\ =
+```math
+\begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n & \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \\ =
 \begin{pmatrix}
 \begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n \end{pmatrix} A  + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} 0_{m,n} 
 & 
 \begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n \end{pmatrix} 0_{n,m}  + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} B 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
 A vyhodnoťme zbytek:
 
-$$
+```math
 \begin{pmatrix}
-\ 
-\boxed{\begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n \end{pmatrix} A  + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} 0_{m,n}}
+\ \boxed{\begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n \end{pmatrix} A  + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} 0_{m,n}}
 & 
 \boxed{\begin{pmatrix} \bar{v}_1 &\dots & \bar{v}_n \end{pmatrix} 0_{n,m}  + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} B} 
 \end{pmatrix} 
 \begin{pmatrix} 
-\ 
-\boxed{\begin{matrix} v_1 \\ \vdots \\ v_n \end{matrix}}  \ 
-\\
-\\
-\boxed{\begin{matrix} u_1 \\ \vdots \\ u_m \end{matrix}}
-\end{pmatrix}$$
+\ \boxed{\begin{matrix} v_1 \\ \vdots \\ v_n \end{matrix}}
+\ \\ \\ \boxed{\begin{matrix} u_1 \\ \vdots \\ u_m \end{matrix}}
+\end{pmatrix}
+```
 
 Součiny s nulovou maticí ignorujme, a zde máme výsledek:
 
-$$= \begin{pmatrix} \bar{v}_1 & \dots & \bar{v}_n \end{pmatrix} A \begin{pmatrix} v_1 \\ \vdots \\ v_n \end{pmatrix} + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} B \begin{pmatrix} u_1 \\ \vdots \\ u_m \end{pmatrix}$$
+```math
+= \begin{pmatrix} \bar{v}_1 & \dots & \bar{v}_n \end{pmatrix} A \begin{pmatrix} v_1 \\ \vdots \\ v_n \end{pmatrix} + \begin{pmatrix} \bar{u}_1 & \dots & \bar{u}_m \end{pmatrix} B \begin{pmatrix} u_1 \\ \vdots \\ u_m \end{pmatrix}
+```
 
 A to přesně odpovídá výslednému výrazu:
 
-$ = \mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u$
+$` = \mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u`$
 ___
 
 Teď, když už máme tu rovnost
 
-$\mathbf w^{\mathrm{H}} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w  = \mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u$
+$`\mathbf w^{\mathrm{H}} \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w  = \mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u`$
 
 tak můžeme začít uvažovat o tom, jestli to je $>0$
 
-1. $A$ i $B$ jsou pozitivně definitní $\implies$ $\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}$ je pozitivně definitní
+1. $A$ i $B$ jsou pozitivně definitní $\implies$ $`\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}`$ je pozitivně definitní
 ![alt text](image-363.png)
 	- nezáporné jsou proto, že $A$ je pozitivně definitní (= $\forall \mathbf v \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf v^H A \mathbf v > 0 $, a když dosadíme $\mathbf 0$, tak to ofc vyjde $0$), to stejné s $B$
-		- je-li $\mathbf w$ netriviální, tak alespoň v jedné z těch částí $v_1, \dots, v_n$ nebo $b_1, \dots, b_n$ je alespoň jeden nenulový prvek, vyjde to kladné, jak vyžaduje levá strana k tomu, aby  $\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}$ byla pozitivně definitní
+		- je-li $\mathbf w$ netriviální, tak alespoň v jedné z těch částí $v_1, \dots, v_n$ nebo $b_1, \dots, b_n$ je alespoň jeden nenulový prvek, vyjde to kladné, jak vyžaduje levá strana k tomu, aby  $`\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}`$ byla pozitivně definitní
 		- kdyby triviální byl, tak to taky nevadí, vyjde $0 = 0$
 
-2. $\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}$ je pozitivně definitní $\implies$ $A$ i $B$ jsou pozitivně definitní
+2. $`\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}`$ je pozitivně definitní $\implies$ $A$ i $B$ jsou pozitivně definitní
 
-$\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}$ je pozitivně definitní znamená $\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0$
+$`\begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix}`$ je pozitivně definitní znamená $`\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0`$
 
 Když můžeme zvolit všechny a bude to platit, zvolme si $\mathbf w = (v_1, \dots, v_n, 0, \dots, 0)^T$, pak při dosazení do  $\mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u$ dostaneme $\mathbf v^H A \mathbf v$
 
 Takže:
 
-$\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0$ $\implies$ 
+$`\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0`$ $\implies$ 
 
-$\mathbf w = (v_1, \dots, v_n, 0, \dots, 0)^T: \quad \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0$ $\implies$
+$`\mathbf w = (v_1, \dots, v_n, 0, \dots, 0)^T: \quad \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0`$ $\implies$
 
 $\mathbf v^H A \mathbf v > 0$, a to je cíl, $A$ tedy je pozitivně definitní
 - ta část $v_1, \dots, v_n$ v $\mathbf w$ je libovolná, tzn. tohle platí $\forall \mathbf v$, přesně jak má být
@@ -343,9 +374,9 @@ Tohle přesně říká kus prezentace:
 - tzn taky volbou vhodného komplex. vektoru:
 	- libovolný $\mathbf u \in \mathbb{C}^m \setminus \set{\mathbf 0}$ doplníme nulami na $\mathbf w = (0, \dots, 0, u_1, \dots, u_m)^T \in \mathbb{C}^{n+m}$, při dosazení do  $\mathbf v^H A \mathbf v + \mathbf u^H B \mathbf u$ dostaneme $\mathbf u^H B \mathbf u$
 
-		$\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0$ $\implies$ 
+		$`\forall \mathbf w \in \mathbb{C}^n \setminus \set{\mathbf 0}: \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0`$ $\implies$ 
 
-		$\mathbf w = (0, \dots, 0, u_1, \dots, u_m)^T: \quad \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0$ $\implies$
+		$`\mathbf w = (0, \dots, 0, u_1, \dots, u_m)^T: \quad \mathbf w^H \begin{pmatrix} A & 0_{n,m} \\ 0_{m,n} & B \end{pmatrix} \mathbf w > 0`$ $\implies$
 
 		$\mathbf u^H B \mathbf u > 0$, tzn. $B$ je pozitivně definitní
 
@@ -433,7 +464,7 @@ $\overline{u_{ij}}$.
 
 Pro větší názornost obrázku jsem u $U^H$ nechal indexování z $U$.
 
-$\underbrace{\begin{pmatrix}
+$`\underbrace{\begin{pmatrix}
 \overline{u_{11}} & 0 & 0 & \dots & 0 \\
 \overline{u_{12}} & \overline{u_{22}} & 0 & \dots & 0 \\
 \overline{u_{13}} & \overline{u_{23}} & \overline{u_{33}} & \dots & 0 \\
@@ -454,7 +485,7 @@ a_{21} & a_{22} & a_{23} & \dots & a_{2n} \\
 a_{31} & a_{32} & a_{33} & \dots & a_{3n} \\
 \vdots & \vdots & \vdots & \ddots & \vdots \\
 a_{n1} & a_{n2} & a_{n3} & \dots & a_{nn}
-\end{pmatrix}}_{A}$
+\end{pmatrix}}_{A}`$
 
 Odvoďmě si např. výpočet $u_{22}$:
 
@@ -564,7 +595,7 @@ $A$ pozitivně definitní $\iff$ existuje Choleského rozklad (algoritmus uspěl
 			- to je vlastnost toho, jak jsme sestrojili ten algoritmus
 				- viz to odvození nahoře, ve kterém je $A$ ta vstupní matice:
 
-				$\underbrace{\begin{pmatrix}
+				$`\underbrace{\begin{pmatrix}
 \overline{u_{11}} & 0 & 0 & \dots & 0 \\
 \overline{u_{12}} & \overline{u_{22}} & 0 & \dots & 0 \\
 \overline{u_{13}} & \overline{u_{23}} & \overline{u_{33}} & \dots & 0 \\
@@ -585,13 +616,17 @@ a_{21} & a_{22} & a_{23} & \dots & a_{2n} \\
 a_{31} & a_{32} & a_{33} & \dots & a_{3n} \\
 \vdots & \vdots & \vdots & \ddots & \vdots \\
 a_{n1} & a_{n2} & a_{n3} & \dots & a_{nn}
-\end{pmatrix}}_{A}$
+\end{pmatrix}}_{A}`$
 
 				tj. z tohoto součinu odvodíme pro algoritmus vzorečky pro výpočet prvků matice $U$, ale zároveň z nich můžeme vyjádřit prvky té původní matice $A$, když ji chceme spočítat, a naopak známe matici $U$:
 
-				$$u_{ii} = \sqrt{a_{ii} - \sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}$$
+				```math
+				u_{ii} = \sqrt{a_{ii} - \sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}
+				```
 
-				$$u_{ij} = \frac{1}{u_{ii}} (a_{ij}- \sum_{k=1}^{i-1} \overline{u_{ki}}u_{kj})$$
+				```math
+				u_{ij} = \frac{1}{u_{ii}} (a_{ij}- \sum_{k=1}^{i-1} \overline{u_{ki}}u_{kj})
+				```
 
 				z těchto dvou rovnici si můžu hned odvodit $a_{ii}$, $a_{ij}$
 
@@ -612,7 +647,9 @@ a_{n1} & a_{n2} & a_{n3} & \dots & a_{nn}
 	> - algoritmus selhal při výpočtu $i$-tého prvku na diagonále $U$, tzn. nepodařilo se nám získat kladnou odmocninu
 	>
 	>
-	> $$u_{ii} = \sqrt{a_{ii} - \underbrace{\sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}_{\normalsize{\mathbf c^H \mathbf c}}}$$
+	> ```math
+	> u_{ii} = \sqrt{a_{ii} - \underbrace{\sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}_{\normalsize{\mathbf c^H \mathbf c}}}
+	> ```
 
 	proto $a_{ii} < \mathbf c^H \mathbf c$
 
@@ -662,7 +699,7 @@ ____
 ### Rekurentní podmínka (Věta o rekurentní podmínce pro pozitivně definitní matice)
 ![alt text](image-385.png)
 - nutno si všimnout, že $\mathbf b \mathbf b^H$ vytvoří matici řádu $n-1$
-	- př. $b b^T = \begin{pmatrix} 2 \\ 6 \end{pmatrix} \begin{pmatrix} 2 & 6 \end{pmatrix} = \begin{pmatrix} 2 \cdot 2 & 2 \cdot 6 \\ 6 \cdot 2 & 6 \cdot 6 \end{pmatrix}$
+	- př. $`b b^T = \begin{pmatrix} 2 \\ 6 \end{pmatrix} \begin{pmatrix} 2 & 6 \end{pmatrix} = \begin{pmatrix} 2 \cdot 2 & 2 \cdot 6 \\ 6 \cdot 2 & 6 \cdot 6 \end{pmatrix}`$
 
 > Matice $B - \frac{1}{a_{11}} \mathbf b \mathbf b^H$ nám může na 1. pohled přijít nepřirozená, ale ve skutečnosti jsme ji už používali, když jsme používali Gaussovu eliminaci
 >
@@ -688,46 +725,46 @@ ____
 > Následně eliminujeme i zbytek 1. řádku. Tzn. provedeme úplně stejné úpravy, ale ne na řádky, ale na sloupce. To odpovídá součinu s maticí úprav zprava = a ta odpovídá stejné matici co předtím, ale hermitovsky transponované:
 >
 > ![alt text](image-390.png)
-- $\begin{array}{|c|c|}
+- $`\begin{array}{|c|c|}
 \hline
 1 & \mathbf{0}^{\mathsf{H}} \\
 \hline
 -\frac{1}{a_{11}}\boldsymbol{b} & \mathbf{I} \\
 \hline
-\end{array}$ je **regulární**
+\end{array}`$ je **regulární**
 	* protože dolní trojúhelníková s $1$ na diagonále
 		- její $\det$ je  $\displaystyle\prod_{i=1}^n r_{ii} = 1$, a víme že $\det \neq 0 \iff \text{ matice regulární }$
 		- nebo taky protože každý sloupec začíná s o 1 delším úsekem nul => LN sloupce => regulární
-- $\begin{array}{|c|c|}
+- $`\begin{array}{|c|c|}
 \hline
 1 & -\frac{1}{a_{11}}\boldsymbol{b}^{\mathsf{H}} \\
 \hline
 \mathbf{0} & \mathbf{I} \\
 \hline
-\end{array}$ je **regulární**
+\end{array}`$ je **regulární**
 	- třeba proto, že pivoty prvky na hlavní diagonále
 	- nebo taky protože to je hermitovská transpozice té předchozí, která je regulární
 
 Ten součin je teda věta $R^H A R$ pozitivně definitní (kde $R$ je regulární) $\iff$ $A$ je pozitivně definitní.
 - ![alt text](image-356.png)
 
-$A$ je pozitivně definitní $\iff$ $R^H A R = \begin{array}{|c|c|}
+$A$ je pozitivně definitní $\iff$ $`R^H A R = \begin{array}{|c|c|}
 \hline
 a_{11} & \mathbf{0}^{\mathsf{H}} \\
 \hline
 \mathbf{0} & \boldsymbol{B} - \frac{1}{a_{11}}\boldsymbol{b}\boldsymbol{b}^{\mathsf{H}} \\
 \hline
-\end{array}$ je pozitivně definitní $\iff$ oba bloky obsahující diagonálu musí být pozitivně definitní (bylo na to už pozorování) $\iff$ $B - \frac{1}{a_{11}} \mathbf b \mathbf b^H$ je pozitivně definitní
+\end{array}`$ je pozitivně definitní $\iff$ oba bloky obsahující diagonálu musí být pozitivně definitní (bylo na to už pozorování) $\iff$ $B - \frac{1}{a_{11}} \mathbf b \mathbf b^H$ je pozitivně definitní
 
 ____
 
-oba bloky $\begin{array}{|c|c|}
+oba bloky $`\begin{array}{|c|c|}
 \hline
 a_{11} & \mathbf{0}^{\mathsf{H}} \\
 \hline
 \mathbf{0} & \boldsymbol{B} - \frac{1}{a_{11}}\boldsymbol{b}\boldsymbol{b}^{\mathsf{H}} \\
 \hline
-\end{array}$ obsahující diagonálu musí být pozitivně definitní:
+\end{array}`$ obsahující diagonálu musí být pozitivně definitní:
 
 - matice 1x1 $(a_{11})$ je pozitivně definitní  $\iff$ $a_{11} \in \reals^+$ , což jsme taky chtěli vědět 
 - $B - \frac{1}{a_{11}} \mathbf b \mathbf b^H$ tedy musí být pozitivně definitní, co je cíl

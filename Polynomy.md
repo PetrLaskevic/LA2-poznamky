@@ -50,15 +50,21 @@ Vždycky číslo $i$ v $a_i$ a $b_i$ odpovídá mocnině u $x$, a jak můžeme s
 		**<u>Důkaz $f_a$ je prostá</u>**
 		1. Definice prosté funkce:
 
-		$$\forall b, c \in M: (b \neq c \implies f_a(b) \neq f_a(c))$$
+		```math
+		\forall b, c \in M: (b \neq c \implies f_a(b) \neq f_a(c))
+		```
 
-		2. Důkaz sporem = tu definici, která je naším výrokem, negujeme. V téhle podobě je to pak definice "$f_a$ není prosté".
+		2. Důkaz sporem = tu definici, která je naším výrokem, negujeme. V téhle podobě je to pak definice "$`f_a`$ není prosté".
 
-		$$\exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))$$
+		```math
+		\exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))
+		```
 
 		3. Takže máme:
 
-		$$f_a \text{ není prosté} \iff \exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))$$
+		```math
+		f_a \text{ není prosté} \iff \exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))
+		```
 		
 		Opřeme se o to $f_a \text{ není prosté}$, z čehož vyplývá, že
 		$b \neq  c$, a tedy př. $b > c$, a zároveň $f_a(b) = f_a(c)$
@@ -69,7 +75,7 @@ Vždycky číslo $i$ v $a_i$ a $b_i$ odpovídá mocnině u $x$, a jak můžeme s
 			- $a > 0$ z definice $f_a$
 			- $b-c > 0$ protože $b > c$, což vyplynulo v 3. kroku důkazu
 		6. Tzn. $0 = a(b-c)$ je spor
-		7. Tedy neplatí "$f_a$ není prosté", tedy $f_a$ je prosté.
+		7. Tedy neplatí "$`f_a`$ není prosté", tedy $f_a$ je prosté.
 
 
 [Pokračování důkazu z LA1](https://kam.mff.cuni.cz/~fiala/LA1/441-telesa.pdf)
@@ -83,7 +89,11 @@ protože $f_a(x)$ těmi členy součinu jenom zamíchá, ale každý z nich tam 
 - zbytek důkazu pak budou algebraické úpravy
 	1. dosadíme $f_a(x) = ax$
 	2. dáme $a$ před produkt
-	3. vydělíme rovnici $$\prod_{x=1}^{p-1}x = a^{p-1} \prod_{x=1}^{p-1}x$$ tím $\displaystyle\prod_{x=1}^{p-1}x$
+	3. vydělíme rovnici
+	   ```math
+	   \prod_{x=1}^{p-1}x = a^{p-1} \prod_{x=1}^{p-1}x
+	   ```
+	   tím $\displaystyle\prod_{x=1}^{p-1}x$
 
 Zpátky k LA2:
 
@@ -130,7 +140,7 @@ $$r(x) = x^2 + x + x^3 + 4x^2 + 1 = x^3 +5x^2 + x + 1 = x^3 + x + 1$$
 ![alt text](image-86.png)
 př. polynom $p(x)$ dělím $(x-x_r)$, kde $x_r$ = kořen toho polynomu, prostě nějaké číslo.
 
-$\underbrace{p(x)}_{\text{dělenec}} = \underbrace{q(x)}_{\text{podíl}} \cdot \underbrace{(x - x_r)}_{\text{dělitel}} + \underbrace{c}_{\text{zbytek}}$
+$`\underbrace{p(x)}_{\text{dělenec}} = \underbrace{q(x)}_{\text{podíl}} \cdot \underbrace{(x - x_r)}_{\text{dělitel}} + \underbrace{c}_{\text{zbytek}}`$
 
 $x_r$ je kořen $p(x)$, tj. když do $p(x)$ dosadím $x_r$, dostanu $0$
 
@@ -262,9 +272,10 @@ Vidíme, že z každého členu můžeme vytknout, a dostat tak výraz na pravé
 
 Provedeme Laplaceův rozvoj podle 1. řádku
 
-$$= 1 (-1)^{1+1} A^{1,1} = 
+```math
+= 1 (-1)^{1+1} A^{1,1} =
 \begin{vmatrix} x_1 - x_0 & x_1(x_1 - x_0) & \dots & x_1^{n-1}(x_1 - x_0) \\ x_2 - x_0 & x_2(x_2 - x_0) & \dots & x_2^{n-1}(x_2 - x_0) \\ \vdots & \vdots & \ddots & \vdots \\ x_n - x_0 & x_n(x_n - x_0) & \dots & x_n^{n-1}(x_n - x_0) \end{vmatrix}
-$$
+```
 
 Z každého řádku vytkneme $x_i - x_0$
 ___
@@ -341,7 +352,7 @@ Ukázka:
 
 ##### 2. fáze
 
-> Hledaný polynom získáme jako lineární kombinaci těch pomocných polynomů, kde koeficienty jsou: jaké ypsilonové hodnoty má cílový polynom v tom bodě nabývat (=$y_i$)
+> Hledaný polynom získáme jako lineární kombinaci těch pomocných polynomů, kde koeficienty jsou: jaké ypsilonové hodnoty má cílový polynom v tom bodě nabývat (=$`y_i`$)
 
 ![alt text](image-104.png)
 - že jo to $p_i(x)$ vždy dá $1$ v tom bodě $x_i$ a $0$ v ostatních $n$ zkoumaných bodech (těch $x_j$)

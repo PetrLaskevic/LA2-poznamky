@@ -109,7 +109,7 @@ $$B = \frac 1 2 (A + A^T)$$
 
 $B$ už je v pohodě matice kvadratické formy, protože je symetrická.
 
-Př. z analytického vyjádření kvadratické formy $g(\mathbf v) = v_1^2 + v_1 v_2 + 3 v_2^2$ (nad $\mathbb{Z}_5$) dostaneme $A = \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix}$ 
+Př. z analytického vyjádření kvadratické formy $g(\mathbf v) = v_1^2 + v_1 v_2 + 3 v_2^2$ (nad $\mathbb{Z}_5$) dostaneme $`A = \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix}`$ 
 
 <details> <summary> Viz ukázka výše s barevnými tečkami </summary>
 
@@ -123,11 +123,15 @@ Př. z analytického vyjádření kvadratické formy $g(\mathbf v) = v_1^2 + v_1
 Zkouška výpočtené A
 </summary>
 
-$$\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 3 \\ 3 & 3 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}$$
+```math
+\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 3 \\ 3 & 3 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix}
+```
 
-$$\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} v_1 & v_1 + 3v_2 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = v_1^2 + (v_1 + 3v_2)v_2 = v_1^2 + v_1v_2 + 3v_2^2$$
+```math
+\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = \begin{pmatrix} v_1 & v_1 + 3v_2 \end{pmatrix} \begin{pmatrix} v_1 \\ v_2 \end{pmatrix} = v_1^2 + (v_1 + 3v_2)v_2 = v_1^2 + v_1v_2 + 3v_2^2
+```
 
-- fungovalo by to i s $\begin{pmatrix} 1 & 0 \\ 1 & 3 \end{pmatrix}$, tj. nemusíme si pamatovat, které souřadnice (z dolních indexů) je která, nebo tak něco.
+- fungovalo by to i s $`\begin{pmatrix} 1 & 0 \\ 1 & 3 \end{pmatrix}`$, tj. nemusíme si pamatovat, které souřadnice (z dolních indexů) je která, nebo tak něco.
 
 </details>
 <br>
@@ -136,7 +140,7 @@ Pak $A$ symetrizujeme:
 
 protože jsme nad $\mathbb{Z}_5$, tak $\frac 1 2$ bude $1 \cdot 2^{-1}$ (inverzní prvek k $2$), což v $\mathbb{Z}_5$ je $3$.
 
-$3 \left(\ \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix} + \begin{pmatrix} 1 & 0 \\ 1 & 3 \end{pmatrix} \ \right) = \begin{pmatrix} 1 & 3 \\ 3 & 3 \end{pmatrix}$
+$`3 \left(\ \begin{pmatrix} 1 & 1 \\ 0 & 3 \end{pmatrix} + \begin{pmatrix} 1 & 0 \\ 1 & 3 \end{pmatrix} \ \right) = \begin{pmatrix} 1 & 3 \\ 3 & 3 \end{pmatrix}`$
 
 To odpovídá výsledku ze slidu.
 ______________
@@ -301,25 +305,25 @@ Aby ten součin $R_n^T A_n R_n$ vyšel diagonální.
 
 V průběhu ukážeme, že umíme vyjádřit výraz obsahující $A_n$ pomocí výrazu, který obsahuje $A_{n-1}$,
 
-konkrétně půjde o ${\color{blue}P_n^T A_n P_n} = \def\arraystretch{1.2}\begin{array}{|c|c|}
+konkrétně půjde o $`{\color{blue}P_n^T A_n P_n} = \def\arraystretch{1.2}\begin{array}{|c|c|}
 \hline
 \color{red}{a_{11}} & \color{blue}{\mathbf{0}^{\mathsf{T}}} \\
 \hline
 \color{blue}{\mathbf{0}} & \color{blue}{\mathbf{A}_{n-1}} \\
 \hline
-\end{array}$
+\end{array}`$
 
 Bez těch $P_n^T$ a $P_n$ to neumíme, to jsou matice elementárních úprav.
 
 To nám vynucuje volbu regulární matice $R_n$
 
-Která právě proto bude $R_n = P_n \cdot  \def\arraystretch{1.2}\begin{array}{|c|c|}
+Která právě proto bude $`R_n = P_n \cdot  \def\arraystretch{1.2}\begin{array}{|c|c|}
 \hline
  1 & {\mathbf{0}^{\mathsf{T}}} \\
 \hline
 {\mathbf{0}} & {\mathbf{R}_{n-1}} \\
 \hline
-\end{array}$
+\end{array}`$
 
 Protože pak totiž po dosazení a transponování
 
@@ -389,7 +393,7 @@ $${
 }$$
 
 To je zajímavé proto, že můžeme snadno dokázat, že tento výraz je diagonální:
-- $\mathbf{R}_{n-1}^T \mathbf{A}_{n-1} \mathbf{R}_{n-1}$ je diagonální z indukčního předpokladu
+- $`\mathbf{R}_{n-1}^T \mathbf{A}_{n-1} \mathbf{R}_{n-1}`$ je diagonální z indukčního předpokladu
 	- ten blok je umístěn tak, že je diagonální i celá bloková matice, protože zbytek 1. sloupce a zbytek 1. řádku tvoří nuly
 
 
@@ -415,13 +419,13 @@ A na symetrickou matici řádu $n-1$ už můžeme aplikovat indukční předpokl
 
 Tato $R_n$ je regulární, protože je součinem regulárních matic:
 - $P_n$ je regulární (že jo $1$ na celé diagonále)
-- $\def\arraystretch{1.2}\begin{array}{|c|c|}
+- $`\def\arraystretch{1.2}\begin{array}{|c|c|}
 \hline
  1 & {\mathbf{0}^{\mathsf{T}}} \\
 \hline
 {\mathbf{0}} & {\mathbf{R}_{n-1}} \\
 \hline
-\end{array}$ je regulární (z indukčního předpokladu, protože $R_{n-1}$ je regulární)
+\end{array}`$ je regulární (z indukčního předpokladu, protože $`R_{n-1}`$ je regulární)
 
 > Lze ověřit, že součin $R_n^T A_n R_n$ nám dává diagonální matici
 >
@@ -448,17 +452,17 @@ Zde přidám obrázek z videa (v prezentaci už nebyl), který to dobře ilustru
 
 - **můj podrobnější obrázek - s bloky co se změní** (na předchozím obrázku to není jenom nakresleno - výsledek bude symetrická matice), takto:
 
-	$A = \begin{pmatrix} 
+	$`A = \begin{pmatrix} 
 0 & a_{1i} & \mathbf{c}^T \\ \hline 
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
-\end{pmatrix}$
+\end{pmatrix}`$
 
-	$A' = \begin{pmatrix} 
+	$`A' = \begin{pmatrix} 
 a_{i1} + (a_{1i} + a_{ii}) & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \\ \hline 
 a_{i1} + a_{ii} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} + \mathbf{d} & \mathbf{d} & C 
-\end{pmatrix}$
+\end{pmatrix}`$
 
 	- $a_{ii} = 0$ 
 	- $a_{i1} + a_{1i}= 2a_{i1}$, protože matice symetrická
@@ -472,15 +476,18 @@ Konkrétně ty součiny
 Matici $A$ řádu $n$ rozdělíme na bloky odpovídající 1. složce, 
 $i$-té složce a zbývajícím $n-2$ složkám:
 
-$$A = \begin{pmatrix} 
+```math
+A = \begin{pmatrix}
 0 & a_{1i} & \mathbf{c}^T \\ \hline 
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
 Matice $E$, která odpovídá přičtení $i$-tého sloupce k 1. sloupci, a její transpozice $E^T$ mají blokový tvar:
 
-$$E = \begin{pmatrix} 
+```math
+E = \begin{pmatrix}
 1 & 0 & \mathbf{0}^T \\ \hline 
 1 & 1 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
@@ -489,11 +496,12 @@ E^T = \begin{pmatrix}
 1 & 1 & \mathbf{0}^T \\ \hline 
 0 & 1 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
 **1. Krok: Řádková úprava $E^T A$ (přičtení $i$-tého řádku k 1. řádku)**
 
-$E^T A = \begin{pmatrix} 
+$`E^T A = \begin{pmatrix} 
 1 & 1 & \mathbf{0}^T \\ \hline aA
 0 & 1 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
@@ -507,11 +515,12 @@ a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline
 a_{i1} & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \\ \hline 
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
-\end{pmatrix}$
+\end{pmatrix}`$
 
 **2. Krok: Sloupcová úprava $(E^T A) E$ (přičtení $i$-tého sloupce k 1. sloupci)**
 
-$$A' = (E^T A) E = \begin{pmatrix} 
+```math
+A' = (E^T A) E = \begin{pmatrix}
 a_{i1} & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \\ \hline 
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
@@ -520,13 +529,16 @@ a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline
 1 & 0 & \mathbf{0}^T \\ \hline 
 1 & 1 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
-$$A' = \begin{pmatrix} 
+```math
+A' = \begin{pmatrix}
 a_{i1} + (a_{1i} + a_{ii}) & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \\ \hline 
 a_{i1} + a_{ii} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} + \mathbf{d} & \mathbf{d} & C 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
 </details>
 
@@ -537,19 +549,19 @@ a_{i1} + a_{ii} & a_{ii} & \mathbf{d}^T \\ \hline
 > ![alt text](image-430.png)
 - což bude jiná matice $E$, protože tamto bylo přičtení, a zde máme jenom prohození.
 
-$A = \begin{pmatrix} 
+$`A = \begin{pmatrix} 
 0 & a_{1i} & \mathbf{c}^T \\ \hline 
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
-\end{pmatrix}$
+\end{pmatrix}`$
 
-$E = E^T = \begin{pmatrix} 
+$`E = E^T = \begin{pmatrix} 
 0 & 1 & \mathbf{0}^T \\ \hline 
 1 & 0 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
-\end{pmatrix}$
+\end{pmatrix}`$
 
-$E^T A = \begin{pmatrix} 
+$`E^T A = \begin{pmatrix} 
 0 & 1 & \mathbf{0}^T \\ \hline 
 1 & 0 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
@@ -563,9 +575,10 @@ a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 0 & a_{1i} & \mathbf{c}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
-\end{pmatrix}$
+\end{pmatrix}`$
 
-$$A' = (E^T A) E = \begin{pmatrix} 
+```math
+A' = (E^T A) E = \begin{pmatrix}
 a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline 
 0 & a_{1i} & \mathbf{c}^T \\ \hline 
 \mathbf{c} & \mathbf{d} & C 
@@ -574,13 +587,16 @@ a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline
 0 & 1 & \mathbf{0}^T \\ \hline 
 1 & 0 & \mathbf{0}^T \\ \hline 
 \mathbf{0} & \mathbf{0} & I_{n-2} 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
-$$A' = \begin{pmatrix} 
+```math
+A' = \begin{pmatrix}
 a_{ii} & a_{i1} & \mathbf{d}^T \\ \hline 
 a_{1i} & 0 & \mathbf{c}^T \\ \hline 
 \mathbf{d} & \mathbf{c} & C 
-\end{pmatrix}$$
+\end{pmatrix}
+```
 
 > Zbývá ošetřit situaci, kdy celý 1. řádek i sloupec jsou nulové
 >
@@ -677,9 +693,9 @@ $$
 	> - pomocnou matici $D'$ si nyní rozložíme jako součin $3$ diagonálních matic, přičemž $D$ bude obsahovat znaménka prvků, které jsou v $D'$ na diagonále.
 
 	> - naším cílem je určit matici $S$ tak, aby byla regulární, tzn. aby všechny prvky na diagonále $S$ byly nenulové.
-	>	- s těmi odmocninami tam ve výsledku součinu vznikne $|d'_{ii}|$, a $d_{ii}$ tam přidá znaménko, čímž vznikne původní prvek $d'_{ii}$
-	>		- že jo $\sqrt{d'_{ii}} \sqrt{d'_{ii}} = \sqrt{(d'_{ii})^2} =  |d'_{ii}|$
-	>		- $\sqrt{-d'_{ii}} \sqrt{-d'_{ii}} = \sqrt{(d'_{ii})^2} =  |d'_{ii}|$
+	>	- s těmi odmocninami tam ve výsledku součinu vznikne $`|d'_{ii}|`$, a $`d_{ii}`$ tam přidá znaménko, čímž vznikne původní prvek $d'_{ii}$
+	>		- že jo $`\sqrt{d'_{ii}} \sqrt{d'_{ii}} = \sqrt{(d'_{ii})^2} =  |d'_{ii}|`$
+	>		- $`\sqrt{-d'_{ii}} \sqrt{-d'_{ii}} = \sqrt{(d'_{ii})^2} =  |d'_{ii}|`$
 
 	![alt text](image-442.png)
 	- $SR$ regulární protože:
@@ -702,7 +718,7 @@ $$
 		- $SR(SR)^{-1} = I$
 
 	![alt text](image-444.png)
-	- tu ekvivalenci jsme odvodili pomocí toho, že $[id]_{B,C} = [id]_{C,B}^{-1}$
+	- tu ekvivalenci jsme odvodili pomocí toho, že $`[id]_{B,C} = [id]_{C,B}^{-1}`$
 
 2. **Jednoznačnost počtu $1, -1, 0$**
 
@@ -726,7 +742,7 @@ $\text{rank }(\mathbf B) = \text{rank }(\text{matice přechodu } \cdot \mathbf B
 
 ![alt text](image-446.png)
 
-> Nyní se zaměříme na počet $1$. Sporem dokážeme, že $\# 1 \text{ v } B$ a $\# 1 \text{ v } C$ se rovnají
+> Nyní se zaměříme na počet $1$. Sporem dokážeme, že $`\# 1 \text{ v } B`$ a $`\# 1 \text{ v } C`$ se rovnají
 
 > Předpokládejme nejprve, že by matice $B$ obsahovala více jedniček než matice $C$, čili $r > s$.
 >
@@ -773,19 +789,19 @@ $U \cap V$ má tedy kladnou dimenzi, tzn kromě $\mathbf 0$ obsahuje alespoň $1
 - stejně tak protože $\mathbf v \neq \mathbf 0$, alespoň jedno z $d_{s+1}, \dots ,d_n$ je nenulové
 
 ![alt text](image-452.png)
-- že jo $r = \# 1 \text{ v } \mathbf B$, a $\mathbf B$ je uspořádána tak, že nejdřív jsou sloupce s $1$ na diagonále, pak sloupce s $-1$, pak s $0$
+- že jo $`r = \# 1 \text{ v } \mathbf B`$, a $\mathbf B$ je uspořádána tak, že nejdřív jsou sloupce s $1$ na diagonále, pak sloupce s $-1$, pak s $0$
 	- tj. prvních $r$ sloupců v $\mathbf B$ obsahuje $1$
-- tj. tím $\mathbf B \begin{pmatrix} a_1 \\ \vdots \\ a_n \\ 0 \\ \vdots \\ 0\end{pmatrix}$ se odstraní  části s $-1$, výsledkem bude $\begin{pmatrix} a_1 \\ \vdots \\ a_n \\ 0 \\ \vdots \\ 0\end{pmatrix}$ 
+- tj. tím $`\mathbf B \begin{pmatrix} a_1 \\ \vdots \\ a_n \\ 0 \\ \vdots \\ 0\end{pmatrix}`$ se odstraní  části s $-1$, výsledkem bude $`\begin{pmatrix} a_1 \\ \vdots \\ a_n \\ 0 \\ \vdots \\ 0\end{pmatrix}`$ 
 
 ![alt text](image-453.png)
 
-$[\boldsymbol{v}]_C = (0, \dots, 0, d_{s+1}, \dots, d_n)^\mathsf{T}$
+$`[\boldsymbol{v}]_C = (0, \dots, 0, d_{s+1}, \dots, d_n)^\mathsf{T}`$
 
 - prvních $s$ sloupců $\mathbf C$ mají na diag. $1$, pak jsou ty s $-1$, na konec jsou ty s $0$ 
 
-- tj. tím $C \begin{pmatrix}0 \\ \vdots \\ 0 \\ d_{s+1} \\ \vdots \\d_n \end{pmatrix}$ se jednak odstraní části $\mathbf C$ s $1$, pak se části s $-1$ potkají s koeficienty $d_{s+1}, \dots, d_{\text{rank}(C)}$ (protože víme, kolik ), a části s $0$ se potkají s koeficienty $d_{\text{rank}(C) + 1}, \dots, d_n$, takže výsledkem bude vektor $\begin{pmatrix} 0 \\ \vdots \\ 0 \\ -d_{s+1} \\ \vdots \\-d_{\text{rank}(C)} \\ 0 \\ \vdots \\ 0 \end{pmatrix}$
+- tj. tím $`C \begin{pmatrix}0 \\ \vdots \\ 0 \\ d_{s+1} \\ \vdots \\d_n \end{pmatrix}`$ se jednak odstraní části $\mathbf C$ s $1$, pak se části s $-1$ potkají s koeficienty $d_{s+1}, \dots, d_{\text{rank}(C)}$ (protože víme, kolik ), a části s $0$ se potkají s koeficienty $d_{\text{rank}(C) + 1}, \dots, d_n$, takže výsledkem bude vektor $`\begin{pmatrix} 0 \\ \vdots \\ 0 \\ -d_{s+1} \\ \vdots \\-d_{\text{rank}(C)} \\ 0 \\ \vdots \\ 0 \end{pmatrix}`$
 
-Pak z $[\mathbf v]_C \begin{pmatrix} 0 \\ \vdots \\ 0 \\ -d_{s+1} \\ \vdots \\-d_{\text{rank}(C)} \\ 0 \\ \vdots \\ 0 \end{pmatrix}$ hned dostáváme $-d_{s+1}^2 - \dots - d_{\text{rank}(C)}^2$
+Pak z $`[\mathbf v]_C \begin{pmatrix} 0 \\ \vdots \\ 0 \\ -d_{s+1} \\ \vdots \\-d_{\text{rank}(C)} \\ 0 \\ \vdots \\ 0 \end{pmatrix}`$ hned dostáváme $-d_{s+1}^2 - \dots - d_{\text{rank}(C)}^2$
 
 ![alt text](image-454.png)
 > - Hodnota kvadratické formy jednoho vektoru nemůže být současně kladná a nekladná (že jo $\mathbf C$ a $\mathbf B$ jsou matice stejné formy)
@@ -809,13 +825,13 @@ Pak z $[\mathbf v]_C \begin{pmatrix} 0 \\ \vdots \\ 0 \\ -d_{s+1} \\ \vdots \\-d
 
 		$[\mathbf v]_C = (a_1, \dots, a_s, 0, \dots, 0)^T$
 
-		$[\mathbf v]_B = (0, \dots, 0, d_{r+1}, \dots, d_n)^T$
+		$`[\mathbf v]_B = (0, \dots, 0, d_{r+1}, \dots, d_n)^T`$
 
 		5. Vyhodnoťme $[\mathbf v]_C^T \mathbf C [\mathbf v]_C$ a $[\mathbf v]_B^T \mathbf B [\mathbf v]_B$
 
 		$g(\mathbf v ) = [\mathbf v]_C^T \mathbf C [\mathbf v]_C = a_1^2 + \dots + a_s^2 > 0$
 
-		$g(v) = [v]_B^T B [v]_B = -d_{r+1}^2 - \dots - d_{\text{rank}(B)}^2 \le 0$
+		$`g(v) = [v]_B^T B [v]_B = -d_{r+1}^2 - \dots - d_{\text{rank}(B)}^2 \le 0`$
 
 		čímž jsme zase došli ke sporu
 

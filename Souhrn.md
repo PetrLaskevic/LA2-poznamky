@@ -51,11 +51,15 @@ $$
 
 2. věta o determinantu součinu dvou matic. (6/12\)
 
-    $$\det(AB)=\det(A) \cdot \det(B)$$
+    ```math
+    \det(AB)=\det(A) \cdot \det(B)
+    ```
 
 3. věta o Laplaceově rozvoji determinantu. (8/10\)
 
-    $$\det(A^{n\times n})=\sum\limits^{n}_{j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})$$
+    ```math
+    \det(A^{n\times n})=\sum\limits^{n}_{j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})
+    ```
 
     $A^{ij}$ je podmatice získaná z $A$ odstraněním i-tého řádku a j-tého sloupce.
 
@@ -63,29 +67,33 @@ $$
 
 	$A_{i\to b}$ značí že i-tý sloupec nahradíme vektorem $b$
 
-    $$Ax=b \implies x_i = \frac{\det(A_{i \to b})}{\det(A)}$$
+    ```math
+    Ax=b \implies x_i = \frac{\det(A_{i \to b})}{\det(A)}
+    ```
 
 5. věta o adjungované matici. (8/10\)
 
-    $$A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\operatorname{adj}(A)}{\det(A)}$$
+    ```math
+    A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\operatorname{adj}(A)}{\det(A)}
+    ```
 
 6. větu o počtu koster grafu. (8/14\)
 
     Laplaceova matice grafu $G$ na $V_G = \set{v_1, . . . , v_n}$ je $L_G \in R^ {n\times n}$, kde $k$ je násobnost hrany a $deg(v_i)$ nepočítá smyčky:
-	$
+	$`
 	L(G)_{ij}=
 	\begin{cases}
 	deg(v_i) & i=j\\
 	-k & (v_i,v_j) \in E_G \land i\ne j\\
 	0
 	\end{cases}
-	$
+	`$
 
 	potom má graf $\det(L^{1,1}_G)$ koster
 
 7. malou Fermatovu větu. (6/8)
 
-    pro každé prvočíslo $p$ a každé $x\in \Bbb{Z}_p \setminus \{0\}$: $x^{p-1}=1$
+    pro každé prvočíslo $p$ a každé $`x\in \Bbb{Z}_p \setminus \{0\}`$: $x^{p-1}=1$
 
 8. větu o Vandermondově matici. (6/10)
 
@@ -93,7 +101,7 @@ $$
 
     Vandermondova matice $V_{n+1}(x_0,\dots,x_n)$ je definovaná takto a koeficienty $a_0,...,a_n$ z polynomu $p$ řeší tuto soustavu:
 
-	$
+	$`
 	\underbrace{\begin{pmatrix}
 	1 &&x_0&&x_0^2&&... &&x_0^n\\
 	1 &&x_1&&x_1^2&&... &&x_1^n\\
@@ -112,7 +120,7 @@ $$
 	\vdots\\
 	y_n\\
 	\end{pmatrix}
-	$
+	`$
 
 	k tomu:
 	Vandermondova matice $V_{n+1}$ je regulární pokud jsou $x_0,\dots,x_n$ navzájem různé
@@ -137,7 +145,7 @@ $$
 
     Pro libovolná $b_0, b_1, . . . , b_{n−1} \in T$ má matice
 
-	$
+	$`
 	\begin{pmatrix}
 	0&0&\dots&0&-b_0\\
 	1&0&...&0&-b_1\\
@@ -145,7 +153,7 @@ $$
 	\vdots&\vdots&\ddots&\vdots&\vdots\\
 	0&0&...&1&-b_{n-1}\\
 	\end{pmatrix}\in \Bbb{T}^{n\times n} 
-	$
+	`$
 
 	charakteristický polynom $(x^n+b_{n-1}x^{n-1}+\dots+b_1x+b_0)(-1)^n$ 
 
@@ -159,7 +167,7 @@ $$
 
 15. větu o Geršgorinových kruzích. (8/10\)
 
-    Nechť $A \in \mathbb{C}^{n\times n}$. Pro každé vlastní číslo $\lambda$ existuje index řádku $i \in \{1, . . . , n\}$ takový, že $|\lambda − a_{ii}| \leq \sum\limits_{j\ne i} |a_{ij}|$.
+    Nechť $A \in \mathbb{C}^{n\times n}$. Pro každé vlastní číslo $\lambda$ existuje index řádku $`i \in \{1, . . . , n\}`$ takový, že $|\lambda − a_{ii}| \leq \sum\limits_{j\ne i} |a_{ij}|$.
 
 16. Cayleyovu–Hamiltonovu větu. (8/14\)
 
@@ -202,10 +210,10 @@ $$
 23. vztah mezi aritmetickým a kvadratickým průměrem. (8/8\)
 
     pro $u\in \Bbb{R}^n$:
-	$
+	$`
 	\frac{\sum\limits_{i=1}^n{u_i}}{n}\leq
 	\sqrt{\frac{\sum\limits_{i=1}^n{u_i^2}}{n}}
-	$
+	`$
 
 24. trojúhelníkovou nerovnost. (6/10\)
 
@@ -238,7 +246,7 @@ $$
 
 31. větu o charakterizaci izometrie pomocí její matice. (8/10\)
 
-    mějme prostory $V$ a $W$ s bázemi $B$ a $C$, pak $f:V \to W$ je bijektivní isometrie, právě když $_C[f]_{B}$ je unitární.
+    mějme prostory $V$ a $W$ s bázemi $B$ a $C$, pak $f:V \to W$ je bijektivní isometrie, právě když $`_C[f]_{B}`$ je unitární.
 
 32. větu o ortogonalitě a prostorech určených maticí. (6/8\)
 
@@ -261,7 +269,7 @@ $$
 
 36. tvrzení o pozitivní definitnosti blokové matice. (8/8\)
 
-    $A, B$ jsou pozitivně definitní, právě když$\begin{pmatrix}A&O_{n,m}\\0_{m,n}&B\end{pmatrix}$ je pozitivně definitní
+    $A, B$ jsou pozitivně definitní, právě když$`\begin{pmatrix}A&O_{n,m}\\0_{m,n}&B\end{pmatrix}`$ je pozitivně definitní
 
 37. větu o třech ekvivalentních podmínkách pro pozitivně definitní matice. (6/9\)
 
@@ -275,7 +283,7 @@ $$
 
 39. větu o rekurentní podmínce pro pozitivně definitní matice. (10/8\)
 
-    matice $A=\begin{pmatrix}a_{11}&b^H\\b&B\end{pmatrix}$ je pozitivně definitní, právě když $a^{11}\in \Bbb{R}^+$ a $B-\frac{bb^H}{a_{11}}$ je pozitivně definitní
+    matice $`A=\begin{pmatrix}a_{11}&b^H\\b&B\end{pmatrix}`$ je pozitivně definitní, právě když $a^{11}\in \Bbb{R}^+$ a $B-\frac{bb^H}{a_{11}}$ je pozitivně definitní
 	toto odpovídá gausově eliminaci kdy se pouze odčítá $\alpha$ násobek řádku od řádku pod ním
 
 40. větu o pozitivně definitních maticích a determinantech. (8/10\)
@@ -306,7 +314,7 @@ $$
 
 42. Sylvesterův zákon setrvačnosti — o diagonalizaci kvadratických forem. (10/14)
 
-    každá kvadratická forma má vzhledem k vhodné bázi diagonální matici která má navíc na diagonále pouze $0,1$ a $-1$. navíc každá taková matice odpovídajcí stejné bázi má stejnou trojici $(\#1,\#-1,\#0)$, kde $\#$ značí počet dotyčných čísel na diagonále. trojice je takzvaná signatura  
+    každá kvadratická forma má vzhledem k vhodné bázi diagonální matici která má navíc na diagonále pouze $0,1$ a $-1$. navíc každá taková matice odpovídajcí stejné bázi má stejnou trojici $`(\#1,\#-1,\#0)`$, kde $`\#`$ značí počet dotyčných čísel na diagonále. trojice je takzvaná signatura  
 
 43. větu o počtu přímek svírajících stejný úhel. (6/8\)
 

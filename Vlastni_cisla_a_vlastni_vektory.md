@@ -5,7 +5,10 @@
 
 ![alt text](image-113.png)
 - kdybychom dovolili nulový vektor, pak by všechny prvky tělesa byly vlastními čísly ($f(\mathbf{0}) = \lambda \mathbf{0} \quad \forall \lambda \in T$)
-- kdybychom to chtěli kvantifikovat tak $$\lambda \text{ je vlastní číslo matice } A \iff \exists \vec{v} \neq \vec{0} : A\vec{v} = \lambda\vec{v}$$
+- kdybychom to chtěli kvantifikovat tak
+  ```math
+  \lambda \text{ je vlastní číslo matice } A \iff \exists \vec{v} \neq \vec{0} : A\vec{v} = \lambda\vec{v}
+  ```
 
 
 ![alt text](image-114.png)
@@ -29,11 +32,11 @@ makes sense, viz. definice matice lineárního zobrazení (z [LA1](https://kam.m
 
 Takže:
 
-$[f]_{B,B} = \begin{pmatrix}
+$`[f]_{B,B} = \begin{pmatrix}
 \vert & \vert \\
 [f(\mathbf{b}_1)]_B & [f(\mathbf{b}_2)]_B \\
 \vert & \vert
-\end{pmatrix}$
+\end{pmatrix}`$
 - že jo ty $\mathbf{b}_1, \mathbf{b}_2 \in B$ jsou implicitně vyjádřeny vůči standardní bázi.
 - aplikujeme na ně zobrazení $f$
 - potom je vyjádříme jako koeficienty lin. kombinace pomocí vektorů $B$ = to je to $[\ ]_B$
@@ -71,10 +74,12 @@ Pro tohle použití, co teď děláme s těmi zobrazeními jsou standardní báz
 
 báze $B$, která je “nestandardní”, třeba:
 
-$$\mathbf{b}_1 = \begin{pmatrix} 2 \\ 0 \end{pmatrix}, \quad \mathbf{b}_2 = \begin{pmatrix} 0 \\ 2 \end{pmatrix}$$
+```math
+\mathbf{b}_1 = \begin{pmatrix} 2 \\ 0 \end{pmatrix}, \quad \mathbf{b}_2 = \begin{pmatrix} 0 \\ 2 \end{pmatrix}
+```
 
 Nyní vezměme vektor 
-$\mathbf{e}_1 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$. Chceme najít jeho souřadnice vzhledem k bázi 
+$`\mathbf{e}_1 = \begin{pmatrix} 1 \\ 0 \end{pmatrix}`$. Chceme najít jeho souřadnice vzhledem k bázi 
 $B$, tedy 
 $[\mathbf{e}_1]_B$.
 
@@ -85,7 +90,9 @@ $$\mathbf{e}_1 = a_1 \mathbf{b}_1 + a_2 \mathbf{b}_2$$
 
 Dosadíme konkrétní čísla:
 
-$$\begin{pmatrix} 1 \\ 0 \end{pmatrix} = a_1 \begin{pmatrix} 2 \\ 0 \end{pmatrix} + a_2 \begin{pmatrix} 0 \\ 2 \end{pmatrix}$$
+```math
+\begin{pmatrix} 1 \\ 0 \end{pmatrix} = a_1 \begin{pmatrix} 2 \\ 0 \end{pmatrix} + a_2 \begin{pmatrix} 0 \\ 2 \end{pmatrix}
+```
 
 Po spočtení soustavy:
 
@@ -119,7 +126,7 @@ Získáme tak sloupce $[f(\mathbf{e}_1)]_B$ a $[f(\mathbf{e}_2)]_B$, a tedy kdy�
 
 S maticí přechodu by to vypadalo takto:
 
-$[f]_{E, B} = [id]_{E, B} \cdot [f]_{E,E}$
+$`[f]_{E, B} = [id]_{E, B} \cdot [f]_{E,E}`$
 
 kde 
 
@@ -154,7 +161,7 @@ Takže násobíme $[id]_{E, B} \cdot \mathbf{w}$, čímž počítáme $[\mathbf{
 
 <u>B) 2. způsob = přes matici přechodu</u>
 
-$[\mathbf w]_B = [id]_{E,B} \cdot [\mathbf w]_E$
+$`[\mathbf w]_B = [id]_{E,B} \cdot [\mathbf w]_E`$
 
 ($[\mathbf w]_E = \mathbf w$ že jo)
 
@@ -178,7 +185,7 @@ nebo
 
 ![alt text](image-120.png)
 
-Náš případ $[\mathbf w ]_B = [id]_{E, B} \cdot [\mathbf w]_B$ z toho pozorování vychází. A to pozorování vychází z toho pozorování o použití matice lineárního zobrazení příp. z toho o složení lineárních zobrazení, zde toho $id(\mathbf u)$. (afaik by šlo i to druhé, protože se v [předchozí prezentaci](https://kam.mff.cuni.cz/~fiala/LA1/612-zobrazeni) (slide 5/14 "Transformace na vektor souřadnic") dozvědeli, že $[\mathbf w ]_B$ je lineární zobrazení, a tato notace je tak "syntax sugar" pro něco, co bychom mohli označit $[f]_{E, B}$).
+Náš případ $`[\mathbf w ]_B = [id]_{E, B} \cdot [\mathbf w]_B`$ z toho pozorování vychází. A to pozorování vychází z toho pozorování o použití matice lineárního zobrazení příp. z toho o složení lineárních zobrazení, zde toho $id(\mathbf u)$. (afaik by šlo i to druhé, protože se v [předchozí prezentaci](https://kam.mff.cuni.cz/~fiala/LA1/612-zobrazeni) (slide 5/14 "Transformace na vektor souřadnic") dozvědeli, že $`[\mathbf w ]_B`$ je lineární zobrazení, a tato notace je tak "syntax sugar" pro něco, co bychom mohli označit $`[f]_{E, B}`$).
 
 
 **Moje alternativní (možná zbytečně komplikované) vysvětlení:**
@@ -187,37 +194,51 @@ Vektor $\mathbf w$ si můžeme vyjádřit jako lin. kombinaci $\sum_{j=1}^n w_j 
 
 Pojďme upravovat vztah $[id]_{E,B} \cdot \mathbf w$
 
-$$[id]_{E,B} \cdot \mathbf w = [id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right)$$
+```math
+[id]_{E,B} \cdot \mathbf w = [id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right)
+```
 
-Víme, že pro maticový součin platí $A(B +C) =AB+AC$, a vektory jsou jen matice o 1 sloupci, tak $A(u + v) = Au + Av$ (u matic lin. zobrazení paralela s linearitou vůči součtu $f(u+v) = f(u) + f(v)$)
+Víme, že pro maticový součin platí $A(B +C) =AB+AC$, a vektory jsou jen matice o 1 sloupci, tak $A(u + v) = Au + Av$ (u matic lin. zobrazení paralela s linearitou vůči součtu $`f(u+v) = f(u) + f(v)`$)
 
 Což tady umožňuje udělat toto: 
 
-$$[id]_{E,B} \cdot (w_1 \mathbf{e}_1 + w_2 \mathbf{e}_2) = ([id]_{E,B} \cdot w_1 \mathbf{e}_1) + ([id]_{E,B} \cdot w_2 \mathbf{e}_2)$$
+```math
+[id]_{E,B} \cdot (w_1 \mathbf{e}_1 + w_2 \mathbf{e}_2) = ([id]_{E,B} \cdot w_1 \mathbf{e}_1) + ([id]_{E,B} \cdot w_2 \mathbf{e}_2)
+```
 
-Taky víme, že pro maticový součin platí $(tA)B = A(tB)$, což pro vektory znamená $(tA)\mathbf w = A(t\mathbf w)$ (= linearita vůči skalárnímu násobku $tf(\mathbf w)) = f(t\mathbf w)$)
+Taky víme, že pro maticový součin platí $(tA)B = A(tB)$, což pro vektory znamená $(tA)\mathbf w = A(t\mathbf w)$ (= linearita vůči skalárnímu násobku $`tf(\mathbf w)) = f(t\mathbf w)`$)
 
-Tedy $[id]_{E,B} \cdot w_1 \mathbf{e}_1 = w_1 \cdot [id]_{E,B} \cdot \mathbf{e}_1$
+Tedy $`[id]_{E,B} \cdot w_1 \mathbf{e}_1 = w_1 \cdot [id]_{E,B} \cdot \mathbf{e}_1`$
 
 Jinými slovy díky linearitě maticového součinu můžeme:
 
-$$[id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right) =  w_1 \cdot [id]_{E,B} \cdot \mathbf{e}_1 + \dots +  w_n \cdot [id]_{E,B} \cdot \mathbf{e}_n \\ = \sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j )$$
+```math
+[id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right) =  w_1 \cdot [id]_{E,B} \cdot \mathbf{e}_1 + \dots +  w_n \cdot [id]_{E,B} \cdot \mathbf{e}_n \\ = \sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j )
+```
 
-$[id]_{E,B} \mathbf{e}_j$ vybere $j$-tý sloupec matice $[id]_{E,B}$, což je $[\mathbf{e}_j]_B$, protože tak jsme matici lineárního zobrazení, a konkrétně matici přechodu $[id]_{E,B}$ [definovali (slide 1/10)](https://kam.mff.cuni.cz/~fiala/LA1/622-matice.pdf)
+$`[id]_{E,B} \mathbf{e}_j`$ vybere $`j`$-tý sloupec matice $`[id]_{E,B}`$, což je $`[\mathbf{e}_j]_B`$, protože tak jsme matici lineárního zobrazení, a konkrétně matici přechodu $`[id]_{E,B}`$ [definovali (slide 1/10)](https://kam.mff.cuni.cz/~fiala/LA1/622-matice.pdf)
 
-$$\sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j ) = \sum_{j=1}^n w_j [\mathbf{e}_j]_B $$
+```math
+\sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j ) = \sum_{j=1}^n w_j [\mathbf{e}_j]_B
+```
 
 Teď použijeme, že zobrazení $[ \mathbf v ]_B$ [je lineární](https://kam.mff.cuni.cz/~fiala/LA1/612-zobrazeni.pdf) (slide 5/14 "Transformace na vektor souřadnic"), platí $f(\mathbf u) + f(\mathbf v) = f(\mathbf u + \mathbf v)$:
 
-$$\sum_{j=1}^n w_j [\mathbf{e}_j]_B = \left[ \sum_{j=1}^n w_j \mathbf{e}_j\right]_B$$
+```math
+\sum_{j=1}^n w_j [\mathbf{e}_j]_B = \left[ \sum_{j=1}^n w_j \mathbf{e}_j\right]_B
+```
 
 A substitujeme: 
 
-$$\left[ \sum_{j=1}^n w_j \mathbf{e}_j\right]_B = [ \mathbf w ]_B$$
+```math
+\left[ \sum_{j=1}^n w_j \mathbf{e}_j\right]_B = [ \mathbf w ]_B
+```
 
 Takže máme 
 
-$$[id]_{E,B} \cdot \mathbf w = [ \mathbf w ]_B$$
+```math
+[id]_{E,B} \cdot \mathbf w = [ \mathbf w ]_B
+```
 
 s použitím vlastností maticového součinu, definice matice lineárního zobrazení, tvrzení, že zobrazení  $[ \mathbf v ]_B$ je lineární
 
@@ -239,11 +260,11 @@ $f(\mathbf{v}) = \mathbf{Av}$ že jo
 - všechno co bylo na červené ose (= všechny skalární násobky vektoru $(1,1)^T$) se $-1$ násobí = otočí na druhou stranu
 - ta matice vznikla jako 
 
-$\begin{pmatrix}
+$`\begin{pmatrix}
 \vert & \vert \\
 [f(\mathbf{e}_1)]_E & [f(\mathbf{e}_2)]_E \\
 \vert & \vert
-\end{pmatrix}$, kde $\mathbf{e}_1 = (1,0)^T$ a $\mathbf{e}_2 = (0,1)^T$ jsou vektory standardní báze
+\end{pmatrix}`$, kde $\mathbf{e}_1 = (1,0)^T$ a $\mathbf{e}_2 = (0,1)^T$ jsou vektory standardní báze
 
 ![alt text](image-123.png)
 - nulový vektor se tady jako ten divný edge case zase nepočítá
@@ -307,7 +328,7 @@ Na této množině $U$ (= "vlastní vektory odpovídající stejnému vlastnímu
 	1. linearita lin. zobrazení k skalárnímu násobku 
 	2. $\mathbf u \in U$ je předpoklad, o který se opřeme:, $\mathbf u \in U \iff f(\mathbf u) = \lambda \mathbf u$, proto substituce
 	3. komutativita a asociativita násobení skalárem
-	4. $ f(t\mathbf u) = \lambda (t \mathbf u)  \iff t \mathbf u \in U$, je to tedy uzavřeno
+	4. $` f(t\mathbf u) = \lambda (t \mathbf u)  \iff t \mathbf u \in U`$, je to tedy uzavřeno
 - uzavřenost na součet
 ![alt text](image-130.png)
  použito:
@@ -335,11 +356,13 @@ $V$ je vektorový prostor nad tělesem
 $\mathbb{T}$ a 
 $f \in \mathcal{L}(V, V)$. 
 
-($f \in \mathcal{L}(V, V)$ = alternativní značka pro: "$f$ je lineární zobrazení z $V$ do $V$", prof. Fiala tuto značku nepoužívá)
+($f \in \mathcal{L}(V, V)$ = alternativní značka pro: "$`f`$ je lineární zobrazení z $V$ do $V$", prof. Fiala tuto značku nepoužívá)
 
 Pak platí:
 
-$$\forall k \in \mathbb{N}, \forall \lambda_1, \dots, \lambda_k \in \mathbb{T}, \forall \mathbf{v}_1, \dots, \mathbf{v}_k \in V \setminus \{ \mathbf{0} \}:$$
+```math
+\forall k \in \mathbb{N}, \forall \lambda_1, \dots, \lambda_k \in \mathbb{T}, \forall \mathbf{v}_1, \dots, \mathbf{v}_k \in V \setminus \{ \mathbf{0} \}:
+```
 
 $$\left( \left( \bigwedge_{i \neq j} \lambda_i \neq \lambda_j \right) \wedge \left( \bigwedge_{i=1}^k f(\mathbf{v}_i) = \lambda_i \mathbf{v}_i \right) \right) \implies \text{LN}(\mathbf{v}_1, \dots, \mathbf{v}_k)$$
 
@@ -366,7 +389,7 @@ $1 = 0$ nebo že „číslo je sudé a liché zároveň“).
 ##### Důkaz věty:
 **Myšlenka: začneme u nějakého $n$ lineárně závislých vektorů. Pak zjistíme, že pro $n-1$ vektorů nám vychází, že nutně musí být též lineárně závislé. Tak to opakujeme, než dojdeme k základnímu případu $n=1$. Ovšem pro $n=1$ vektorů určitě platí, že jsou lineárně nezávislé (je to že jo $1$ vektor). To je spor.**
 - těch mnoho iterací zmenšování $n$ si ale můžeme ušetřit
-	- to je ta fráze "$k$ je nejmenší počet lin. závislých vektorů"
+	- to je ta fráze "$`k`$ je nejmenší počet lin. závislých vektorů"
 		- tím zaručíme, že tam není vektor navíc, který se neúčastní lin. kombinace, kterou vyjádřujeme nějaký jiný vektor, tj. že v té lin. kombinaci nejsou nulové koeficienty
 			- a odebráním jednoho vektoru z takové množiny se už určitě stane, že vektory už **nebudou** lineárně závislé
 				- ale tím argumentem, jako předtím, ukážeme, že $k-1$ vektorů je závislých
@@ -474,7 +497,7 @@ ___________
 ![alt text](image-144.png)
 = z def. algebraicky uzavřeného tělesa = pro každý polynom stupně $\ge 1$ v něm existuje kořen
 
-- ještě docela zajímavá záležitost, proč jsme mohli prohodit pořadí členů (u polynomů obecně jsme měli $(x - r_i)$, (kde $r_i$ je kořen) a pak u definice charakteristického polynomů jsme měli členy, kde jsme odečítali $x$, stejně jako tady máme $(\lambda_i - x)$)
+- ještě docela zajímavá záležitost, proč jsme mohli prohodit pořadí členů (u polynomů obecně jsme měli $(x - r_i)$, (kde $r_i$ je kořen) a pak u definice charakteristického polynomů jsme měli členy, kde jsme odečítali $x$, stejně jako tady máme $`(\lambda_i - x)`$)
 
 	Zápis s členy $(\lambda_i - x)$ je trochu "elegantnější", protože skryje v reprezentaci polynomu člen $a_n = (-1)^n$ do těch závorek. 
 
@@ -483,9 +506,9 @@ ___________
 
 	$(\lambda_1 - x)^{r_1}(\lambda_2 - x)^{r_2} \dots (\lambda_k - x)^{r_k}$
 
-	$ = (-1(x - \lambda_1))^{r_1}(-1(x - \lambda_2))^{r_2} \dots (-1(x - \lambda_k))^{r_k}$
+	$` = (-1(x - \lambda_1))^{r_1}(-1(x - \lambda_2))^{r_2} \dots (-1(x - \lambda_k))^{r_k}`$
 
-	$ = (-1)^{r_1}(x - \lambda_1)^{r_1}(-1)^{r_2}(x - \lambda_2)^{r_2} \dots (-1)^{r_k}(x - \lambda_k)^{r_k}$
+	$` = (-1)^{r_1}(x - \lambda_1)^{r_1}(-1)^{r_2}(x - \lambda_2)^{r_2} \dots (-1)^{r_k}(x - \lambda_k)^{r_k}`$
 
 	$= (-1)^{r_1 + \dots + r_k} (x - \lambda_1)^{r_1}(x - \lambda_2)^{r_2} \dots(x - \lambda_k)^{r_k}$
 
@@ -584,19 +607,29 @@ Označme $(x^n + b_{n-1} x^{n-1} + \dots + b_1 x + b_0)(-1)^n$ jako $P_n(x)$
 
 	Použijeme ten Laplaceův rozvoj podle 1. řádku:
 
-	$$P_n(x) = -x(-1)^{1+1}P_{n-1}(x) + (-1)^n b_0$$
+	```math
+	P_n(x) = -x(-1)^{1+1}P_{n-1}(x) + (-1)^n b_0
+	```
 
 	A algebraickými úpravami do cíle:
 
-	$$P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_{P_{n-1}(x)} + (-1)^n b_0$$
+	```math
+	P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_{P_{n-1}(x)} + (-1)^n b_0
+	```
 
 	Upravíme první část: $-x \cdot (-1)^{n-1} = (-1) \cdot (-1)^{n-1} \cdot x = (-1)^n \cdot x$.
 
-	$$P_n(x) = (-1)^n \cdot x \cdot (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + (-1)^n b_0$$
+	```math
+	P_n(x) = (-1)^n \cdot x \cdot (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + (-1)^n b_0
+	```
 
-	$$P_n(x) = (-1)^n \left[ x(x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + b_0 \right]$$
+	```math
+	P_n(x) = (-1)^n \left[ x(x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + b_0 \right]
+	```
 
-	$$P_n(x) = (-1)^n (x^n + b_{n-1}x^{n-1} + \dots + b_1x + b_0)$$
+	```math
+	P_n(x) = (-1)^n (x^n + b_{n-1}x^{n-1} + \dots + b_1x + b_0)
+	```
 
 	________
 
@@ -661,7 +694,9 @@ Hezky to ilustruje alternativní zápis, co jsem našel:
 
 Pro matici $A$ jsou řádkové Geršgorinovy kruhy:
 
-$$D_i=\{z\in\mathbb C:\ |z-a_{ii}|\le R_i\}, \qquad R_i=\sum_{j\ne i}|a_{ij}|$$
+```math
+D_i=\{z\in\mathbb C:\ |z-a_{ii}|\le R_i\}, \qquad R_i=\sum_{j\ne i}|a_{ij}|
+```
 
 Věta pouze zaručuje
 
@@ -735,7 +770,9 @@ Poté jakoby za $x^i$ "dosadíme" $A^i$ (pomocí běžných operací), a poté a
 
 	Tu matici $M$ můžeme složit z víc matic, kde bude vždycky:
 	
-	$$x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \\ \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}$$
+	```math
+	x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \\ \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}
+	```
 
 	Viz ukázka:
 
@@ -778,8 +815,11 @@ V prezentaci to napsal trochu komplikovaněji, ale je to to samé
 	- $A \text{ "děleno" } A = A^1 \cdot A^{-1} = I_n$
 		- tenhle argument jenom pro regulární matice, kdežto tady se $A^0 = I_n$ tak definuje pro všechny - aby př. to tady v tom důkazu vycházelo
 	
-	- **znění téhle Cayley-Hamiltonovy věty**, to $b_0 I$ v něm: $$b_n A^n + b_{n-1} A^{n-1} + \dots + b_1 A^1 + b_0 I = 0$$ 
-	je analogie k předchozímu zápisu polynomu $\sum_{i=0}^n b_i x^i$, kde $b_0 x^0$ byl roven $b_0$ (viz diskuze, co je $0^0$, je to zde $1$ )
+	- **znění téhle Cayley-Hamiltonovy věty**, to $b_0 I$ v něm:
+	  ```math
+	  b_n A^n + b_{n-1} A^{n-1} + \dots + b_1 A^1 + b_0 I = 0
+	  ``` 
+	  je analogie k předchozímu zápisu polynomu $\sum_{i=0}^n b_i x^i$, kde $b_0 x^0$ byl roven $b_0$ (viz diskuze, co je $0^0$, je to zde $1$ )
 	- forward ref, dávalo by to smysl i protože: $A^k = R D^k R^{-1}$ aby platilo pro $k=0$: $A^0 = R D^0 R^{-1} = R \cdot I \cdot R^{-1} = R \cdot R^{-1} = I$ (Protože u diagonální matice 
 $D$ jsou na diagonále čísla, a pro ně platí 
 $d_{ii}^0 = 1$, což z 

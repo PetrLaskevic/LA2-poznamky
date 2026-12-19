@@ -38,7 +38,7 @@ Pak ukážeme, že tomu tak není, že koeficienty této lineární kombinace bu
 - $\mathbf v_j^T \mathbf v_i = \langle \mathbf v_j | \mathbf v_i \rangle$
 - $\mathbf v_i^T \mathbf v_j = \langle \mathbf v_i | \mathbf v_j \rangle$
 - jsme na realných číslech, $\langle \mathbf v_j | \mathbf v_i \rangle = \langle \mathbf v_i | \mathbf v_j \rangle$
-- $\langle \mathbf v_i | \mathbf v_j \rangle = \begin{cases} 1 & \text{pro } i = j \\ \cos\varphi & \text{jinak}\end{cases}$
+- $`\langle \mathbf v_i | \mathbf v_j \rangle = \begin{cases} 1 & \text{pro } i = j \\ \cos\varphi & \text{jinak}\end{cases}`$
 ____
 
 Pro každé $j \in \set{1, \dots, n}:$

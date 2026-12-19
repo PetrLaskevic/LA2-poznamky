@@ -128,12 +128,12 @@ Jinými slovy opravdu platí, že:
 	
 => skutečně, jenom ta permutace nás zajímá, úvodní vztah platí:
 
-$\begin{vmatrix}
+$`\begin{vmatrix}
 a_{11} & a_{12} & \dots & a_{1n} \\
 0 & a_{22} & \dots & a_{2n} \\
 \vdots & \ddots & \ddots & \vdots \\
 0 & \dots & 0 & a_{nn}
-\end{vmatrix} = a_{11} a_{22} \dots a_{nn}$
+\end{vmatrix} = a_{11} a_{22} \dots a_{nn}`$
 
 ![alt text](image-9.png)
 
@@ -291,10 +291,10 @@ prezentace: https://kam.mff.cuni.cz/~fiala/LA2/121-linearita.pdf
 ![alt text](image-24.png)
 tj. $A$ vytvoříme z $B$ a $C$
 
-$a_{k,j} = \begin{cases} 
+$`a_{k,j} = \begin{cases} 
 b_{ij} + c_{ij} & \text{když} & k = i \\
 b_{kj} & \text{když} & k \neq i
-\end{cases}$
+\end{cases}`$
 
 ten výraz $b_{kj} = c_{kj}$ je tam jenom nepořádná notace, chtěl zároveň říct že se rovnají když $k \neq i$ (proto v té větě je "splňují"), není myšlena návratová hodnota porovnání nebo tak něco:
 
@@ -311,15 +311,21 @@ jinými slovy kromě $i$-tého řádku, které mají matice $B$ a $C$ jiný, tak
 ![alt text](image-28.png)
 3. mezikrok, roznásobíme, substitujeme + distributivita sumy, na 2 členy, jeden s béčky, jeden s céčky
 
-$$\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)} \\  + \ c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}$$
+```math
+\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)} \\  + \ c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}
+```
 
 distributivita sumy ($\sum (X + Y) = \sum X + \sum Y$):
 
-$$\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}\\ + \sum_{p \in S_n} c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}$$
+```math
+\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}\\ + \sum_{p \in S_n} c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} a_{k, p(k)}
+```
 
 a pak substitujeme:
 
-$$\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} b_{k, p(k)}\\ + \sum_{p \in S_n} c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} c_{k, p(k)}$$
+```math
+\sum_{p \in S_n} b_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} b_{k, p(k)}\\ + \sum_{p \in S_n} c_{i, p(i)} \ \text{sgn}(p) \prod_{k \in \set{1, \dots, n} \setminus \set{i}} c_{k, p(k)}
+```
 
 přesně toto je zde vyjádřeno v jednom kroku:
 ![alt text](image-29.png)
@@ -342,11 +348,14 @@ TLDR: Pro trojici matic, kde $i$-tý řádek v $A$ je součtem $i$-tého řádku
 
 Hlavním nástrojem zde budou elementární matice. Abychom se přesvědčili, že už pro ně platí $\det(EB)= \det E \det B$, musíme rozebrat jednotlivé typy elementárních operací a jejich matice.
 ![alt text](image-36.png)
-př. tato matice přičte k 2. řádku 3. řádek $$E = \begin{pmatrix}
- 1 & 0 & 0  \\
- 0 & 1 & 1 \\
- 0 & 0 & 1
-\end{pmatrix}$$
+př. tato matice přičte k 2. řádku 3. řádek
+```math
+E = \begin{pmatrix}
+1 & 0 & 0
+\\ 0 & 1 & 1
+\\ 0 & 0 & 1
+\end{pmatrix}
+```
 (
 
 $$E \cdot B = EB$$
@@ -369,28 +378,39 @@ $$
 
 )
 
-Pak tedy $$\det EB = \det E \cdot \det B = 1 \cdot \det B$$ platí, protože $EB$ je matice, která vznikla přičtením 1 násobku $i$-tého řádku k $j$-tému, a už jsme si ukázali, že tahle úprava determinant nemění.
+Pak tedy
+```math
+\det EB = \det E \cdot \det B = 1 \cdot \det B
+```
+platí, protože $EB$ je matice, která vznikla přičtením 1 násobku $i$-tého řádku k $j$-tému, a už jsme si ukázali, že tahle úprava determinant nemění.
 ![alt text](image-37.png)
-př. $$E = \begin{pmatrix}
- 1 & 0 & 0  \\
- 0 & t & 0 \\
- 0 & 0 & 1
-\end{pmatrix}$$
+př.
+```math
+E = \begin{pmatrix}
+1 & 0 & 0
+\\ 0 & t & 0
+\\ 0 & 0 & 1
+\end{pmatrix}
+```
 
-($$\begin{pmatrix}
- 1 & 0 & 0  \\
- 0 & t & 0 \\
- 0 & 0 & 1
+(
+```math
+\begin{pmatrix}
+1 & 0 & 0
+\\ 0 & t & 0
+\\ 0 & 0 & 1
 \end{pmatrix}  \cdot 
 \begin{pmatrix}
- 1 & 2 & 3  \\
- 4 & 5 & 6 \\
- 7 & 8 & 9
+1 & 2 & 3
+\\ 4 & 5 & 6
+\\ 7 & 8 & 9
 \end{pmatrix} = \begin{pmatrix}
- 1 & 2 & 3  \\
- t \cdot 4 & t \cdot 5 & t \cdot6 \\
- 7 & 8 & 9
-\end{pmatrix}$$)
+1 & 2 & 3
+\\ t \cdot 4 & t \cdot 5 & t \cdot6
+\\ 7 & 8 & 9
+\end{pmatrix}
+```
+)
 
 
 $$\det(EB) = \det E \cdot \det B = t \cdot \det B$$
@@ -482,11 +502,15 @@ protože jsme si právě dokázali, že pro jakékoli obecné matice $A, B$ plat
 
 			> Permutace s **kladným znaménkem jsou sudé**:
 
-			$$+1 = (-1)^{\operatorname{＃ inverzí}} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}$$
+			```math
+			+1 = (-1)^{\operatorname{＃ inverzí}} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
+			```
 
 			> Permutace s **záporným znaménkem jsou liché**
 
-			$$-1 = (-1)^{\operatorname{\# inverzí}} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus} $$
+			```math
+			-1 = (-1)^{\operatorname{\# inverzí}} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus}
+			```
 
 			**<u>Takže jsem odvodil to, podle čeho to napsal on:</u>**
 
@@ -513,16 +537,16 @@ vyšlo by to i takto:
 $(-1)^{i-1+j-1} = (-1)^{i+j}$
 
 V tom kroku z 
-$\begin{vmatrix}- & \mathbf{e}_1^T & - \\
+$`\begin{vmatrix}- & \mathbf{e}_1^T & - \\
 \dots & \dots & \dots \\
 \dots & \dots & \dots
-\end{vmatrix}$ na $\left| \ \begin{array}{|c|c|}
+\end{vmatrix}`$ na $`\left| \ \begin{array}{|c|c|}
 \hline
 1 & \mathbf{0}^T \\
 \hline
 \mathbf{0} & \mathbf{A}^{ij} \\
 \hline
-\end{array} \ \right|$ jsme si převedli matici na sort of "odstupňovaný" tvar a rozdělili na 4 bloky (=4 podmatice):
+\end{array} \ \right|`$ jsme si převedli matici na sort of "odstupňovaný" tvar a rozdělili na 4 bloky (=4 podmatice):
 - víme, že první řádek je $(1, 0, \dots, 0)^T$
 	- **protože má $1$ na 1. pozici, tak jím můžeme vyeleminovat všechny prvky pod v 1. sloupci**
 
@@ -607,7 +631,7 @@ Toto platí pro všechny členy na hlavní diagonále nové matice vzniklé sou�
 ![alt text](image-59.png)
 - je tam drobná chybka v indexování  
  
-	-	(mělo by tam být $(A \cdot \operatorname{adj} A)_{12}$, protože touto částí slidu ![alt text](image-60.png) mimoděk předělal indexování z $C_{ij}$ na $C_{ji}$,
+	-	(mělo by tam být $`(A \cdot \operatorname{adj} A)_{12}`$, protože touto částí slidu ![alt text](image-60.png) mimoděk předělal indexování z $`C_{ij}`$ na $C_{ji}$,
 
 		ptal jsem se, hlubší význam toto předělání nemá, čistě jde o to, zvýraznit, že v obou případech je tam stejný sloupec z $\operatorname{adj} A$ (oranžově) a v prvním případě stejné číslo u řádku a sloupce (červeně)
 		![](dotaz.png)
@@ -655,15 +679,15 @@ $$
 
 Dále pak algebraickými úpravami:
 
-$$
+```math
 \begin{align*}
-A \cdot \operatorname{adj} A &= \det(A) \cdot I \quad /:\det A \\
-\frac{1}{\det A} \cdot A \cdot \operatorname{adj} A &= I \quad / \ \text{"komutativita" \\ (přesunutí skal. násobku dovnitř matic. součinu)} \\
-A \cdot \frac{1}{\det A} \cdot \operatorname{adj} A &= I \quad / \ \text{asociativita} \\
-A \cdot \underbrace{\left( \frac{1}{\det A} \cdot \operatorname{adj} A \right)}_{\mathbf{A^{-1}}}&= I \\
-A^{-1} &= \frac{1}{\det A} \cdot \operatorname{adj} A
+A \cdot \operatorname{adj} A &= \det(A) \cdot I \quad /:\det A
+\\ \frac{1}{\det A} \cdot A \cdot \operatorname{adj} A &= I \quad / \ \text{"komutativita" \\ (přesunutí skal. násobku dovnitř matic. součinu)}
+\\ A \cdot \frac{1}{\det A} \cdot \operatorname{adj} A &= I \quad / \ \text{asociativita}
+\\ A \cdot \underbrace{\left( \frac{1}{\det A} \cdot \operatorname{adj} A \right)}_{\mathbf{A^{-1}}}&= I
+\\ A^{-1} &= \frac{1}{\det A} \cdot \operatorname{adj} A
 \end{align*}
-$$
+```
 
 ### Cramerovo pravidlo (Cramerovo pravidlo pro řešení soustav přes determinanty)
 
@@ -678,7 +702,7 @@ $i$-tá složka řešení je dána: $x_i = \frac 1 {\det A} \cdot \det(A_{i \to 
 ![alt text](image-65.png)
 (že jo lineární kombinace sloupců)
 ![alt text](image-66.png)
-(že jo bylo potřeba zapsat $\color{green}{\sum_{j=1}^n x_j \vec{a_j}}$ do té matice po složkách, $\vec{a_j}$ je tvořen prvky $\begin{pmatrix} a_{1,j} \\ \vdots \\ a_{n, j}\end{pmatrix}$)
+(že jo bylo potřeba zapsat $\color{green}{\sum_{j=1}^n x_j \vec{a_j}}$ do té matice po složkách, $\vec{a_j}$ je tvořen prvky $`\begin{pmatrix} a_{1,j} \\ \vdots \\ a_{n, j}\end{pmatrix}`$)
 
 (pak bylo třeba rozložit to na těch víc determinantů, pomocí linearity:
 
@@ -742,10 +766,10 @@ a_{n1} & \dots & \color{green}{a_{ni}} & \dots & a_{nn}
 TODO: možná přidat důkaz, že díky linearitě vůči součtu můžeme indeed takhle splitovat 1 sloupec podle víc řádků současně?
 Jakoby tohle v obecnosti 
 
-$\det \begin{pmatrix}{u} +{v} &{a} \\{w} +{x} &{b} \end{pmatrix} = \det \begin{pmatrix}{u} &{a} \\{w} &{b} \end{pmatrix} + \det \begin{pmatrix}{v} &{a} \\ {x} &{b} \end{pmatrix}$
+$`\det \begin{pmatrix}{u} +{v} &{a} \\{w} +{x} &{b} \end{pmatrix} = \det \begin{pmatrix}{u} &{a} \\{w} &{b} \end{pmatrix} + \det \begin{pmatrix}{v} &{a} \\ {x} &{b} \end{pmatrix}`$
 - afaik nejjednodušeji takto: $\det A = \det A^T$, a proto můžeme každou z těch matic transponovat:
 
-	$\det \begin{pmatrix} u+v & w+x \\ a & b \end{pmatrix} = \det \begin{pmatrix} u & w \\ a & b \end{pmatrix} + \det \begin{pmatrix} v & x \\ a & b \end{pmatrix}$
+	$`\det \begin{pmatrix} u+v & w+x \\ a & b \end{pmatrix} = \det \begin{pmatrix} u & w \\ a & b \end{pmatrix} + \det \begin{pmatrix} v & x \\ a & b \end{pmatrix}`$
 
 	- a na to už můžeme použít linearitu vzhledem ke sčítání řadků, kterou už máme.
 
@@ -839,11 +863,13 @@ $\det \begin{pmatrix}{u} +{v} &{a} \\{w} +{x} &{b} \end{pmatrix} = \det \begin{p
 
 	Laplaceova matice $L$ o rozměrech $n \times n$ je definována jako rozdíl:
 
-	$$L = D - A$$
+	```math
+	L = D - A
+	```
 
 	Kde:
 
-	$D$ je matice stupňů (diagonální matice, kde na diagonále $D_{ii}$ je počet sousedů vrcholu $i$, tedy jeho stupeň $\deg(v_i)$).
+	$D$ je matice stupňů (diagonální matice, kde na diagonále $D_{ii}$ je počet sousedů vrcholu $i$, tedy jeho stupeň $`\deg(v_i)`$).
 	$A$ je matice sousednosti ($A_{ij} = 1$, pokud mezi vrcholy $i$ a $j$ vede hrana, jinak $0$).
 
 	Jednotlivé prvky matice $L$ tedy vypadají takto:
@@ -909,13 +935,13 @@ Máme graf $G$ s $m$ hranami, pro ten platí rekurentní formule $\kappa(G) = \k
 Dosadíme do $\kappa(G) = \kappa(G - e) + \kappa(G \circ e)$ a dostaneme:
 $\kappa(G) = \det(L_{G - e}^{11})  + \det(L_{G \circ e}^{11})$
 
-- a teď použijeme to, co jsme si ukázali na slidu "Souvislost  mezi rekurencí a linearitou determinantu" (že jsou matice $A := L^{11}_G$, $B := L_{G-e}^{11}$ shodné kromě $(L_{G-e}^{11})_{11} = (L^{11}_G)_{11} - 1$ (tam hrana z 1. do 2. vedla, zvyšovala tak stupeň), a tedy 1. sloupec $L^{11}_G$ vyjádříme jako součet 1. sloupce $L_{G-e}^{11}$, a vektoru $\mathbf e_1$ std. báze, pak rozložíme výsledek na 2 determinanty (linearita), a dojdeme tím k $\det L_{G-e}^{11} + \det L_{G \circ e}^{11}$ (2. člen dostaneme Laplaceovým rozvojem podél 1. sloupce, tj. $(-1)^{1+1} 1 \det C$, viz ta poznámka, že $C = A^{11} = B^{11}$ ($C := L^{11}_{G \circ e}$), tedy 2. člen = $(-1)^{1+1} 1 \det L^{11}_{G \circ e} = \det L^{11}_{G \circ e}$ ) ), dostaneme $\det(L_{G - e}^{11})  + \det(L_{G \circ e}^{11}) = \det(L_G^{11})$, a tím indukční krok dokončíme. Tím tedy budeme mít dokázané $\kappa(G) = \det(L_G^{11})$
+- a teď použijeme to, co jsme si ukázali na slidu "Souvislost  mezi rekurencí a linearitou determinantu" (že jsou matice $`A := L^{11}_G`$, $`B := L_{G-e}^{11}`$ shodné kromě $`(L_{G-e}^{11})_{11} = (L^{11}_G)_{11} - 1`$ (tam hrana z 1. do 2. vedla, zvyšovala tak stupeň), a tedy 1. sloupec $`L^{11}_G`$ vyjádříme jako součet 1. sloupce $`L_{G-e}^{11}`$, a vektoru $`\mathbf e_1`$ std. báze, pak rozložíme výsledek na 2 determinanty (linearita), a dojdeme tím k $`\det L_{G-e}^{11} + \det L_{G \circ e}^{11}`$ (2. člen dostaneme Laplaceovým rozvojem podél 1. sloupce, tj. $(-1)^{1+1} 1 \det C$, viz ta poznámka, že $C = A^{11} = B^{11}$ ($`C := L^{11}_{G \circ e}`$), tedy 2. člen = $`(-1)^{1+1} 1 \det L^{11}_{G \circ e} = \det L^{11}_{G \circ e}`$ ) ), dostaneme $`\det(L_{G - e}^{11})  + \det(L_{G \circ e}^{11}) = \det(L_G^{11})`$, a tím indukční krok dokončíme. Tím tedy budeme mít dokázané $\kappa(G) = \det(L_G^{11})$
 
 **Základ indukce (Base case)**:
 
 souvislý 2vrcholový $G$ bez smyček, $\kappa(G) = \det(L^{11}_G)$ platí, protože: pro něj, když má jen 2 vrcholy, platí:
 
-$\kappa(G) = \underbrace{|E_G|}_{\text{počet vláken v násobné hraně}} = \underbrace{\deg(v_2)}_{\text{stupeň, ať už 1. či 2. vrcholu}} = \underbrace{(L_G)_{2,2}}_{\text{tak je } L_G \text{ definována}} = \underbrace{\det L^{11}_G}_{\text{po odebrání 1. řádku a 1. sloupce z 2x2 matice zbyde akorát 1x1}}$
+$`\kappa(G) = \underbrace{|E_G|}_{\text{počet vláken v násobné hraně}} = \underbrace{\deg(v_2)}_{\text{stupeň, ať už 1. či 2. vrcholu}} = \underbrace{(L_G)_{2,2}}_{\text{tak je } L_G \text{ definována}} = \underbrace{\det L^{11}_G}_{\text{po odebrání 1. řádku a 1. sloupce z 2x2 matice zbyde akorát 1x1}}`$
 
 ![alt text](image-483.png)
 <details> 
