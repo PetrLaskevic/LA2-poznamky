@@ -502,7 +502,9 @@ protože jsme si právě dokázali, že pro jakékoli obecné matice $A, B$ plat
 
 			> Permutace s **kladným znaménkem jsou sudé**:
 
-          $$+1 = (-1)^{\mathop{\mathrm{{＃ inverzí}}}\nolimits} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}$$
+          ```math
+          +1 = (-1)^{\mathop{\mathrm{{＃ inverzí}}}\nolimits} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
+          ```
 
 			> Permutace s **záporným znaménkem jsou liché**
 

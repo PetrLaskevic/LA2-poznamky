@@ -123,9 +123,13 @@ Př. z analytického vyjádření kvadratické formy $g(\mathbf v) = v_1^2 + v_1
 Zkouška výpočtené A
 </summary>
 
-$$\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 3 \cr 3 & 3 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix}$$
+```math
+\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 3 \cr 3 & 3 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix}
+```
 
-$$\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 1 \cr 0 & 3 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix} = \begin{pmatrix} v_1 & v_1 + 3v_2 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix} = v_1^2 + (v_1 + 3v_2)v_2 = v_1^2 + v_1v_2 + 3v_2^2$$
+```math
+\begin{pmatrix} v_1 & v_2 \end{pmatrix} \begin{pmatrix} 1 & 1 \cr 0 & 3 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix} = \begin{pmatrix} v_1 & v_1 + 3v_2 \end{pmatrix} \begin{pmatrix} v_1 \cr v_2 \end{pmatrix} = v_1^2 + (v_1 + 3v_2)v_2 = v_1^2 + v_1v_2 + 3v_2^2
+```
 
 - fungovalo by to i s $`\begin{pmatrix} 1 & 0 \\ 1 & 3 \end{pmatrix}`$, tj. nemusíme si pamatovat, které souřadnice (z dolních indexů) je která, nebo tak něco.
 
@@ -472,11 +476,15 @@ Konkrétně ty součiny
 Matici $A$ řádu $n$ rozdělíme na bloky odpovídající 1. složce, 
 $i$-té složce a zbývajícím $n-2$ složkám:
 
-$$A = \begin{pmatrix} 0 & a_{1i} & \mathbf{c}^T \cr \hline a_{i1} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} & \mathbf{d} & C \end{pmatrix}$$
+```math
+A = \begin{pmatrix} 0 & a_{1i} & \mathbf{c}^T \cr \hline a_{i1} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} & \mathbf{d} & C \end{pmatrix}
+```
 
 Matice $E$, která odpovídá přičtení $i$-tého sloupce k 1. sloupci, a její transpozice $E^T$ mají blokový tvar:
 
-$$E = \begin{pmatrix} 1 & 0 & \mathbf{0}^T \cr \hline 1 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}, \qquad E^T = \begin{pmatrix} 1 & 1 & \mathbf{0}^T \cr \hline 0 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}$$
+```math
+E = \begin{pmatrix} 1 & 0 & \mathbf{0}^T \cr \hline 1 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}, \qquad E^T = \begin{pmatrix} 1 & 1 & \mathbf{0}^T \cr \hline 0 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}
+```
 
 **1. Krok: Řádková úprava $E^T A$ (přičtení $i$-tého řádku k 1. řádku)**
 
@@ -498,9 +506,13 @@ a_{i1} & a_{ii} & \mathbf{d}^T \\ \hline
 
 **2. Krok: Sloupcová úprava $(E^T A) E$ (přičtení $i$-tého sloupce k 1. sloupci)**
 
-$$A' = (E^T A) E = \begin{pmatrix} a_{i1} & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \cr \hline a_{i1} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} & \mathbf{d} & C \end{pmatrix} \begin{pmatrix} 1 & 0 & \mathbf{0}^T \cr \hline 1 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}$$
+```math
+A' = (E^T A) E = \begin{pmatrix} a_{i1} & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \cr \hline a_{i1} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} & \mathbf{d} & C \end{pmatrix} \begin{pmatrix} 1 & 0 & \mathbf{0}^T \cr \hline 1 & 1 & \mathbf{0}^T \cr \hline \mathbf{0} & \mathbf{0} & I_{n-2} \end{pmatrix}
+```
 
-$$A' = \begin{pmatrix} a_{i1} + (a_{1i} + a_{ii}) & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \cr \hline a_{i1} + a_{ii} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} + \mathbf{d} & \mathbf{d} & C \end{pmatrix}$$
+```math
+A' = \begin{pmatrix} a_{i1} + (a_{1i} + a_{ii}) & a_{1i} + a_{ii} & \mathbf{c}^T + \mathbf{d}^T \cr \hline a_{i1} + a_{ii} & a_{ii} & \mathbf{d}^T \cr \hline \mathbf{c} + \mathbf{d} & \mathbf{d} & C \end{pmatrix}
+```
 
 </details>
 
