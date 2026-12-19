@@ -190,7 +190,7 @@ použito:
 
 ![alt text](image-15.png)
 ![alt text](image-17.png)
-(protože výměna 2 řádků = ta permutace je transpozice = záporné znaménko ($-1^{\operatorname{＃ inverzí}} = -1^1$)) => ? je to 1, nebo jak to je přesně s tím grafem? nekříží to víc po cestě?
+(protože výměna 2 řádků = ta permutace je transpozice = záporné znaménko ($-1^{\mathop{\mathrm{{＃ inverzí}}}\nolimits} = -1^1$)) => ? je to 1, nebo jak to je přesně s tím grafem? nekříží to víc po cestě?
 
 ![alt text](image-18.png)
 
@@ -498,18 +498,18 @@ protože jsme si právě dokázali, že pro jakékoli obecné matice $A, B$ plat
 			
 			![https://kam.mff.cuni.cz/~fiala/LA1/420-permutace.pdf, slide 12](image-50.png)
 
-			Akorát, že tady na to nešel přes $\operatorname{＃} \text{inverzí } p$, ale přes délku cyklu té permutace (tahle permutace má 1 cyklus, je to že jo ten "pointer chase")	![](počet%20inverzí.png)
+			Akorát, že tady na to nešel přes $\mathop{\mathrm{{＃}}}\nolimits \text{inverzí } p$, ale přes délku cyklu té permutace (tahle permutace má 1 cyklus, je to že jo ten "pointer chase")	![](počet%20inverzí.png)
 
 			> Permutace s **kladným znaménkem jsou sudé**:
 
           ```math
-          +1 = (-1)^{\operatorname{＃ inverzí}} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
+          +1 = (-1)^{\mathop{\mathrm{{＃ inverzí}}}\nolimits} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
           ```
 
 			> Permutace s **záporným znaménkem jsou liché**
 
           ```math
-          -1 = (-1)^{\operatorname{\# inverzí}} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus}
+          -1 = (-1)^{\mathop{\mathrm{{\# inverzí}}}\nolimits} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus}
           ```
 
 			**<u>Takže jsem odvodil to, podle čeho to napsal on:</u>**
@@ -612,18 +612,18 @@ Nejpve sem dám ten slide celý, a pak ho okomentuju, v srozumitelnějším poř
 
 > Důkaz vyplývá z Laplaceova rozvoje. Nejprve zjistíme, co získáme, když vynásobíme matici $A$ se svou adjungovanou maticí.
 
-$A \cdot \operatorname{adj} A$
+$A \cdot \mathop{\mathrm{{adj}}}\nolimits A$
 
 ![alt text](image-56.png)
-$(A \cdot \operatorname{adj} A)_{2,2}$ je součin $\color{green}{\text{2. řádku } A}$ s $\color{blue}{\text{2. sloupcem } \operatorname{adj} A}$, výsledkem je skalár.
+$(A \cdot \mathop{\mathrm{{adj}}}\nolimits A)_{2,2}$ je součin $\color{green}{\text{2. řádku } A}$ s $\color{blue}{\text{2. sloupcem } \mathop{\mathrm{{adj}}}\nolimits A}$, výsledkem je skalár.
 
-V 2. sloupci $\operatorname{adj} A$ najdeme části členů (znaménko $\cdot$ determinant) Laplaceova rozvoje podle 2. řádku.
+V 2. sloupci $\mathop{\mathrm{{adj}}}\nolimits A$ najdeme části členů (znaménko $\cdot$ determinant) Laplaceova rozvoje podle 2. řádku.
 
 Když provádíme takto ten součin s 2. řádkem $A$, tak tím tomu přidáme ty členy $a_{ij}$.
 
 Uvědomme si, že teď levá strana zcela odpovídá definici Laplaceova rozvoje podle 2. řádku, který nám tedy dává determinant $A$.
 
-Toto platí pro všechny členy na hlavní diagonále nové matice vzniklé součinem $A \cdot \operatorname{adj} A$  , jak dokládá tato část slajdu:
+Toto platí pro všechny členy na hlavní diagonále nové matice vzniklé součinem $A \cdot \mathop{\mathrm{{adj}}}\nolimits A$  , jak dokládá tato část slajdu:
 
 ![alt text](image-57.png)
 (že jo vždycky sedí řádek, tedy část $a_{ij}$ s částí, kterého řádku to je rozvoj $(-1)^{i+j} \det A^{ij}$)
@@ -631,9 +631,9 @@ Toto platí pro všechny členy na hlavní diagonále nové matice vzniklé sou�
 ![alt text](image-59.png)
 - je tam drobná chybka v indexování  
  
-	-	(mělo by tam být $`(A \cdot \operatorname{adj} A)_{12}`$, protože touto částí slidu ![alt text](image-60.png) mimoděk předělal indexování z $`C_{ij}`$ na $C_{ji}$,
+	-	(mělo by tam být $`(A \cdot \mathop{\mathrm{{adj}}}\nolimits A)_{12}`$, protože touto částí slidu ![alt text](image-60.png) mimoděk předělal indexování z $`C_{ij}`$ na $C_{ji}$,
 
-		ptal jsem se, hlubší význam toto předělání nemá, čistě jde o to, zvýraznit, že v obou případech je tam stejný sloupec z $\operatorname{adj} A$ (oranžově) a v prvním případě stejné číslo u řádku a sloupce (červeně)
+		ptal jsem se, hlubší význam toto předělání nemá, čistě jde o to, zvýraznit, že v obou případech je tam stejný sloupec z $\mathop{\mathrm{{adj}}}\nolimits A$ (oranžově) a v prvním případě stejné číslo u řádku a sloupce (červeně)
 		![](dotaz.png)
 		šlo by to vyřešit i takto:
 		![alt text](image-71.png), ale (ptal jsem se)
@@ -646,7 +646,7 @@ Toto platí pro všechny členy na hlavní diagonále nové matice vzniklé sou�
 
 	)
 
-To je skalární součin $\color{red}{\text{1. řádku } A}$ s $\color{blue}{\text{2. sloupcem } \operatorname{adj} A}$. Tady to "nesedí", červené členy jsou od jiného řádku než modré členy. To znamená, že stále počítáme determinant nějaké matice, ale už to nebude matice $A$.
+To je skalární součin $\color{red}{\text{1. řádku } A}$ s $\color{blue}{\text{2. sloupcem } \mathop{\mathrm{{adj}}}\nolimits A}$. Tady to "nesedí", červené členy jsou od jiného řádku než modré členy. To znamená, že stále počítáme determinant nějaké matice, ale už to nebude matice $A$.
 
 Modré členy jsou část Laplaceova rozvoje podle 2. řádku, bez koeficientů $a_{ij}$ 2. řádku. Když ty koeficienty vyměníme, tak jako kdybychom vyměnili 2. řádek matice $A$ za jiný. (že jo, ty podmatice $A^{ij}$ ten řádek neobsahují, ty to neovlivní.) - a my jsme je tady vyměnili tak, aby to byly koeficienty nějakého dalšího řádku. Takže máme teď 2 stejné řádky v matici, a tzn. je singulární, tzn. její determinant je $0$.
 
@@ -659,7 +659,7 @@ Celkově tedy:
 ![alt text](image-62.png)
 
 $$
-A \cdot \operatorname{adj} A =
+A \cdot \mathop{\mathrm{{adj}}}\nolimits A =
 \begin{pmatrix}
 \det A & 0 & \dots & 0 \\
 0 & \ddots &\ddots  & \vdots   \\
@@ -681,11 +681,11 @@ Dále pak algebraickými úpravami:
 
 ```math
 \begin{align*}
-A \cdot \operatorname{adj} A &= \det(A) \cdot I \quad /:\det A
-\\ \frac{1}{\det A} \cdot A \cdot \operatorname{adj} A &= I \quad / \ \text{"komutativita" \\ (přesunutí skal. násobku dovnitř matic. součinu)}
-\\ A \cdot \frac{1}{\det A} \cdot \operatorname{adj} A &= I \quad / \ \text{asociativita}
-\\ A \cdot \underbrace{\left( \frac{1}{\det A} \cdot \operatorname{adj} A \right)}_{\mathbf{A^{-1}}}&= I
-\\ A^{-1} &= \frac{1}{\det A} \cdot \operatorname{adj} A
+A \cdot \mathop{\mathrm{{adj}}}\nolimits A &= \det(A) \cdot I \quad /:\det A
+\\ \frac{1}{\det A} \cdot A \cdot \mathop{\mathrm{{adj}}}\nolimits A &= I \quad / \ \text{"komutativita" \\ (přesunutí skal. násobku dovnitř matic. součinu)}
+\\ A \cdot \frac{1}{\det A} \cdot \mathop{\mathrm{{adj}}}\nolimits A &= I \quad / \ \text{asociativita}
+\\ A \cdot \underbrace{\left( \frac{1}{\det A} \cdot \mathop{\mathrm{{adj}}}\nolimits A \right)}_{\mathbf{A^{-1}}}&= I
+\\ A^{-1} &= \frac{1}{\det A} \cdot \mathop{\mathrm{{adj}}}\nolimits A
 \end{align*}
 ```
 

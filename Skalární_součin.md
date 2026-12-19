@@ -544,7 +544,7 @@ Jinými slovy:
 		Důvody (LA1):
 
       ```math
-      \dim(R_A) = \dim(S_A) = \operatorname{rank}(A) = \operatorname{rank}(A^T)
+      \dim(R_A) = \dim(S_A) = \mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A^T)
       ```
 
 		---
@@ -556,7 +556,7 @@ Jinými slovy:
 		---
 
       ```math
-      \operatorname{rank}(A) = \operatorname{rank}(A')
+      \mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A')
       ```
 
 		- elementární úpravy nemění dimenzi řádkového prostoru.	
@@ -576,7 +576,7 @@ Jinými slovy:
 	Protože jsou řádky matice 
 	$A$ lineárně nezávislé (matice je regulární), vektor 
 	$\mathbf b_i$ nikdy neleží v lineárním obalu předchozích vektorů 
-	$\operatorname{span}(\mathbf b_1, \dots, \mathbf b_{i-1})$.
+	$\mathop{\mathrm{{span}}}\nolimits(\mathbf b_1, \dots, \mathbf b_{i-1})$.
 	Díky tomu je vektor 
 	$\mathbf c_i$ vždy nenulový (
 	$\mathbf c_i \neq 0$), a tedy jeho norma je ostře kladná: 
@@ -879,7 +879,7 @@ Vidíme tedy, že každé $\mathbf x$ můžeme vyjádřit jenom pomocí vektorů
 
 $$\mathbf x = \langle \mathbf x \mid \mathbf b_1 \rangle \mathbf b_1 + \dots + \langle \mathbf x \mid \mathbf b_k \rangle \mathbf b_k$$
 
-- tím jsme ukázali $\mathbf{x} \in (V^\perp)^\perp \implies \mathbf{x} \in \operatorname{span}(B) = V$, což je definice podmnožiny $(V^\perp)^\perp \subseteq V$
+- tím jsme ukázali $\mathbf{x} \in (V^\perp)^\perp \implies \mathbf{x} \in \mathop{\mathrm{{span}}}\nolimits(B) = V$, což je definice podmnožiny $(V^\perp)^\perp \subseteq V$
 
 - můžeme tu rovnost ale interpetovat dále, a dostat z ní i druhou inkluzi, a tedy přímo rovnost:
 

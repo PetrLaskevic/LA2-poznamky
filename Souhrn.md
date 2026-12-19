@@ -74,7 +74,7 @@ $$
 5. věta o adjungované matici. (8/10\)
 
    ```math
-   A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\operatorname{adj}(A)}{\det(A)}
+   A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\mathop{\mathrm{{adj}}}\nolimits(A)}{\det(A)}
    ```
 
 6. větu o počtu koster grafu. (8/14\)
