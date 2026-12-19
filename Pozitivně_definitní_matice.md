@@ -72,9 +72,7 @@ To Gramova matice splňuje $\langle \mathbf u | \mathbf v \rangle = [ \mathbf v 
 
 Odvoďme si nejdřív obecný vzorec pro tento maticový součin:
 
-```math
-\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})
-```
+$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
 
 Označme si:
 - řádek délky $n$: $\mathbf d = (\bar{d}_1 \ \dots \ \bar{d}_n)$
@@ -84,51 +82,33 @@ Označme si:
 Součin
 
 
-```math
-(\text{matice } n \times n) \times (\text{sloupec délky $n$})
-```
+$$(\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
 
 výsledek $B \mathbf c$ je vektor, $i$-tá složka je:
 
-```math
-(B \mathbf c)_{i} = \sum_{j=1}^n b_{i,j} \cdot c_j
-```
+$$(B \mathbf c)_ {i} = \sum_{j=1}^n b_{i,j} \cdot c_j$$
 
 Tedy:
 
-```math
-B \mathbf c = \begin{pmatrix} (B \mathbf c)_1 \cr \vdots \cr (B \mathbf c)_n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}
-```
+$$B \mathbf c = \begin{pmatrix} (B \mathbf c)_ 1 \cr \vdots \cr (B \mathbf c)_ n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}$$
 
 Součin
 
-```math
-\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})
-```
+$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
 
-```math
-(\bar{d}_1 \ \dots \ \bar{d}_n) \cdot \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix} = \bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j
-```
+$$(\bar{d}_ 1 \ \dots \ \bar{d}_ n) \cdot \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix} = \bar{d}_ 1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_ n \sum_{j=1}^n b_{n,j} \cdot c_j$$
 
-```math
-\bar{d}_1 \sum_{j=1}^n b_{1,j} \cdot c_j  + \dots + \bar{d}_n \sum_{j=1}^n b_{n,j} \cdot c_j = \sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right)
-```
+$$\bar{d}_ 1 \sum_{j=1}^n b_{1,j} \cdot c_j  + \dots + \bar{d}_ n \sum_{j=1}^n b_{n,j} \cdot c_j = \sum_{i=1}^n \left( \bar{d}_ i \sum_{j=1}^n b_{i,j} \cdot c_j \right)$$
 
-```math
-\sum_{i=1}^n \left( \bar{d}_i \sum_{j=1}^n b_{i,j} \cdot c_j \right) = \sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)
-```
+$$\sum_{i=1}^n \left( \bar{d}_ i \sum_{j=1}^n b_{i,j} \cdot c_j \right) = \sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_ i b_{i,j} \cdot c_j \right)$$
 
-```math
-\sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_i b_{i,j} \cdot c_j \right)
-```
+$$\sum_{i=1}^n \left(  \sum_{j=1}^n \bar{d}_ i b_{i,j} \cdot c_j \right)$$
 
 A to už je velmi podobné výrazu na obrázku - akorát oproti němu mám prohozený význam proměnných $i$ a $j$,jelikož na obrázku je $\bar{d}_j$ a já mám $\bar{d}_i$, stejně tak na obrázku je $c_i$ a já mám $c_j$.
 
 To můžu jednoduše změnit:
 
-```math
-\sum_{j=1}^n \left(  \sum_{i=1}^n \bar{d}_j b_{j,i} \cdot c_i \right)
-```
+$$\sum_{j=1}^n \left(  \sum_{i=1}^n \bar{d}_ j b_{j,i} \cdot c_i \right)$$
 
 A nyní stačí jen prohodit vnější a vnitřní sumu - to můžeme udělat, i tak projdeme všechny prvky, ale v jiném pořadí, součet je komutativní, pohoda
 - stejně jako dva vnořené `for` cykly můžeme prohodit a projde to stejné prvky, tj.
@@ -156,9 +136,7 @@ for j in range(n):
 </tr>
 </table>
 
-```math
-\sum_{i=1}^n \sum_{j=1}^n \bar{d}_j b_{j,i} \cdot c_i
-```
+$$\sum_{i=1}^n \sum_{j=1}^n \bar{d}_ j b_{j,i} \cdot c_i$$
 
 Z toho už je vidět, proč je tam $A^T$ (že jo $A^T := a_{j,i}$)
 

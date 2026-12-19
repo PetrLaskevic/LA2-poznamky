@@ -55,9 +55,7 @@ $$
 
 3. věta o Laplaceově rozvoji determinantu. (8/10\)
 
-   ```math
-   \det(A^{n\times n})=\sum\limits^{n}_{j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})
-   ```
+   $$\det(A^{n\times n})=\sum\limits^{n}_ {j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})$$
 
     $A^{ij}$ je podmatice získaná z $A$ odstraněním i-tého řádku a j-tého sloupce.
 

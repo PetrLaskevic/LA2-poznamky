@@ -192,17 +192,13 @@ Vektor $\mathbf w$ si můžeme vyjádřit jako lin. kombinaci $\sum_{j=1}^n w_j 
 
 Pojďme upravovat vztah $[id]_{E,B} \cdot \mathbf w$
 
-```math
-[id]_{E,B} \cdot \mathbf w = [id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right)
-```
+$$[id]_ {E,B} \cdot \mathbf w = [id]_ {E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right)$$
 
 Víme, že pro maticový součin platí $A(B +C) =AB+AC$, a vektory jsou jen matice o 1 sloupci, tak $A(u + v) = Au + Av$ (u matic lin. zobrazení paralela s linearitou vůči součtu $`f(u+v) = f(u) + f(v)`$)
 
 Což tady umožňuje udělat toto: 
 
-```math
-[id]_{E,B} \cdot (w_1 \mathbf{e}_1 + w_2 \mathbf{e}_2) = ([id]_{E,B} \cdot w_1 \mathbf{e}_1) + ([id]_{E,B} \cdot w_2 \mathbf{e}_2)
-```
+$$[id]_ {E,B} \cdot (w_1 \mathbf{e}_ 1 + w_2 \mathbf{e}_ 2) = ([id]_ {E,B} \cdot w_1 \mathbf{e}_ 1) + ([id]_ {E,B} \cdot w_2 \mathbf{e}_ 2)$$
 
 Taky víme, že pro maticový součin platí $(tA)B = A(tB)$, což pro vektory znamená $(tA)\mathbf w = A(t\mathbf w)$ (= linearita vůči skalárnímu násobku $`tf(\mathbf w)) = f(t\mathbf w)`$)
 
@@ -210,21 +206,15 @@ Tedy $`[id]_{E,B} \cdot w_1 \mathbf{e}_1 = w_1 \cdot [id]_{E,B} \cdot \mathbf{e}
 
 Jinými slovy díky linearitě maticového součinu můžeme:
 
-```math
-[id]_{E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right) =  w_1 \cdot [id]_{E,B} \cdot \mathbf{e}_1 + \dots +  w_n \cdot [id]_{E,B} \cdot \mathbf{e}_n \newline = \sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j )
-```
+$$[id]_ {E,B} \cdot \left( \sum_{j=1}^n w_j \mathbf e_j \right) =  w_1 \cdot [id]_ {E,B} \cdot \mathbf{e}_ 1 + \dots +  w_n \cdot [id]_ {E,B} \cdot \mathbf{e}_ n \newline = \sum_{j=1}^n w_j ( [id]_ {E,B} \mathbf{e}_ j )$$
 
 $`[id]_{E,B} \mathbf{e}_j`$ vybere $`j`$-tý sloupec matice $`[id]_{E,B}`$, což je $`[\mathbf{e}_j]_B`$, protože tak jsme matici lineárního zobrazení, a konkrétně matici přechodu $`[id]_{E,B}`$ [definovali (slide 1/10)](https://kam.mff.cuni.cz/~fiala/LA1/622-matice.pdf)
 
-```math
-\sum_{j=1}^n w_j ( [id]_{E,B} \mathbf{e}_j ) = \sum_{j=1}^n w_j [\mathbf{e}_j]_B
-```
+$$\sum_{j=1}^n w_j ( [id]_ {E,B} \mathbf{e}_ j ) = \sum_{j=1}^n w_j [\mathbf{e}_ j]_ B$$
 
 Teď použijeme, že zobrazení $[ \mathbf v ]_B$ [je lineární](https://kam.mff.cuni.cz/~fiala/LA1/612-zobrazeni.pdf) (slide 5/14 "Transformace na vektor souřadnic"), platí $f(\mathbf u) + f(\mathbf v) = f(\mathbf u + \mathbf v)$:
 
-```math
-\sum_{j=1}^n w_j [\mathbf{e}_j]_B = \left[ \sum_{j=1}^n w_j \mathbf{e}_j\right]_B
-```
+$$\sum_{j=1}^n w_j [\mathbf{e}_ j]_ B = \left[ \sum_{j=1}^n w_j \mathbf{e}_ j\right]_ B$$
 
 A substitujeme: 
 
@@ -605,9 +595,7 @@ Označme $(x^n + b_{n-1} x^{n-1} + \dots + b_1 x + b_0)(-1)^n$ jako $P_n(x)$
 
 	A algebraickými úpravami do cíle:
 
-   ```math
-   P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_{P_{n-1}(x)} + (-1)^n b_0
-   ```
+   $$P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_ {P_{n-1}(x)} + (-1)^n b_0$$
 
 	Upravíme první část: $-x \cdot (-1)^{n-1} = (-1) \cdot (-1)^{n-1} \cdot x = (-1)^n \cdot x$.
 
@@ -756,9 +744,7 @@ Poté jakoby za $x^i$ "dosadíme" $A^i$ (pomocí běžných operací), a poté a
 
 	Tu matici $M$ můžeme složit z víc matic, kde bude vždycky:
 	
-   ```math
-   x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \cr \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}
-   ```
+   $$x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \cr \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}$$
 
 	Viz ukázka:
 

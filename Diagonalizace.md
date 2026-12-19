@@ -587,9 +587,7 @@ Vysvětlení ukázky
 
 Podle věty $D$ = $R^{-1}AR$ je diagonální
 
-```math
-\underbrace{\mathbf D}_{\large [f]_{B,B}} = \underbrace{\mathbf R^{-1}}_{\large [id]_{E,B}} \cdot \underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot \underbrace{\mathbf R}_{\large [id]_{B,E}}
-```
+$$\underbrace{\mathbf D}_ {\large [f]_ {B,B}} = \underbrace{\mathbf R^{-1}}_ {\large [id]_ {E,B}} \cdot \underbrace{\mathbf A}_ {\large [f]_ {E,E}} \cdot \underbrace{\mathbf R}_ {\large [id]_ {B,E}}$$
 
 A viz
 
@@ -604,9 +602,7 @@ A viz
 
 $R$ je $[id]_{B,E}$, proto "je složena z vhodných vlastních vektorů příslušných vlastním číslům", tj:
 
-```math
-R = [id]_{B,E} = \begin{pmatrix} \vert & \vert \cr [\text{id}(\mathbf{b}_1)]_E & [\text{id}(\mathbf{b}_2)]_E \cr \vert & \vert \end{pmatrix}
-```
+$$R = [id]_ {B,E} = \begin{pmatrix} \vert & \vert \cr [\text{id}(\mathbf{b}_ 1)]_ E & [\text{id}(\mathbf{b}_ 2)]_ E \cr \vert & \vert \end{pmatrix}$$
 
 Tj. lineárně nezávislé vlastní vektory jsou sloupce $R$.
 
