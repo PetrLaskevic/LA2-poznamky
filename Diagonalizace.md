@@ -300,9 +300,7 @@ Důkaz:
 	$C$: Jak zapíšeme $\lambda_1 \mathbf v_1$ pomocí vektorů 
 	$\mathbf v_1, \mathbf v_2, \dots, \mathbf v_n$?
 
-   ```math
-   \lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n
-   ```
+   $$\lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n$$
 
 	První sloupec 
 	$D$: Jsou to právě ty koeficienty: 
@@ -589,12 +587,7 @@ Vysvětlení ukázky
 
 Podle věty $D$ = $R^{-1}AR$ je diagonální
 
-```math
-\underbrace{\mathbf D}_{\large [f]_{B,B}} =
-\underbrace{\mathbf R^{-1}}_{\large [id]_{E,B}} \cdot 
-\underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot 
-\underbrace{\mathbf R}_{\large [id]_{B,E}}
-```
+$$\underbrace{\mathbf D}_{\large [f]_{B,B}} = \underbrace{\mathbf R^{-1}}_{\large [id]_{E,B}} \cdot \underbrace{\mathbf A}_{\large [f]_{E,E}} \cdot \underbrace{\mathbf R}_{\large [id]_{B,E}}$$
 
 A viz
 
@@ -609,13 +602,7 @@ A viz
 
 $R$ je $[id]_{B,E}$, proto "je složena z vhodných vlastních vektorů příslušných vlastním číslům", tj:
 
-```math
-R = [id]_{B,E} = \begin{pmatrix}
-\vert & \vert
-\\ [\text{id}(\mathbf{b}_1)]_E & [\text{id}(\mathbf{b}_2)]_E
-\\ \vert & \vert
-\end{pmatrix}
-```
+$$R = [id]_{B,E} = \begin{pmatrix} \vert & \vert \cr [\text{id}(\mathbf{b}_1)]_E & [\text{id}(\mathbf{b}_2)]_E \cr \vert & \vert \end{pmatrix}$$
 
 Tj. lineárně nezávislé vlastní vektory jsou sloupce $R$.
 

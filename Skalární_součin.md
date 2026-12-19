@@ -180,15 +180,11 @@ $\sum u_i \cdot \overline{v_i}$. Protože
 $v_i = 1$, tak 
 $\overline{1} = 1$.
 
-```math
-\langle \boldsymbol{u} \mid \boldsymbol{v}\rangle = u_1 \cdot 1 + u_2 \cdot 1 + \dots + u_n \cdot 1 = \sum_{i=1}^n u_i
-```
+$$\langle \boldsymbol{u} \mid \boldsymbol{v}\rangle = u_1 \cdot 1 + u_2 \cdot 1 + \dots + u_n \cdot 1 = \sum_{i=1}^n u_i$$
 
 Když na to aplikujeme tu absolutní hodnotu z, máme levou stranu:
 
-```math
-\left| \sum_{i=1}^n u_i \right| = |\langle \boldsymbol{u} \mid \boldsymbol{v} \rangle |
-```
+$$\left| \sum_{i=1}^n u_i \right| = |\langle \boldsymbol{u} \mid \boldsymbol{v} \rangle |$$
 
 Pak aplikujeme Cauchyho-Schwarzovu větu.
 
@@ -543,21 +539,15 @@ Jinými slovy:
 
 		Důvody (LA1):
 
-      ```math
-      \dim(R_A) = \dim(S_A) = \mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A^T)
-      ```
+      $$\dim(R_A) = \dim(S_A) = \mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A^T)$$
 
 		---
 
-      ```math
-      A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})
-      ```
+      $$A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})$$
 
 		---
 
-      ```math
-      \mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A')
-      ```
+      $$\mathop{\mathrm{{rank}}}\nolimits(A) = \mathop{\mathrm{{rank}}}\nolimits(A')$$
 
 		- elementární úpravy nemění dimenzi řádkového prostoru.	
 			- dimenze řádkového prostoru je rovna dimenzi sloupcového prostoru (protože př. $\det A = \det A^T$ - tedy buď obě jsou singulární (rank < n), anebo regulární (rank = n))
@@ -569,9 +559,7 @@ Jinými slovy:
 
 	V algoritmu Grama-Schmidta v každém kroku počítáme:
 
-  ```math
-  \mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\| \mathbf c_i\|}
-  ```
+  $$\mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\Vert \mathbf c_i\Vert}$$
 
 	Protože jsou řádky matice 
 	$A$ lineárně nezávislé (matice je regulární), vektor 
@@ -822,9 +810,7 @@ To znamená, že $\mathbf w$ patří do lineárního obalu $C$. Předtím jsme �
 > V tuto chvíli jsme ve skutečnosti ukázali i 2. z inkluzí, čili množina $C$ generuje ortogonální doplněk prostoru $V$.
 
 - že jo
-  ```math
-  \forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l
-  ```
+  $$\forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l$$
 
 každý $\mathbf w$ je dán právě lineární kombinací vektorů z $C$, tzn. $C$ je dokonce báze $` V^\perp`$ (ty vektory jsou LN). Tj. $\text{span } C = V^\perp$
 
@@ -850,16 +836,12 @@ Na tohle, aby to bylo zcela zřejmé, provedeme kus důkazu, který jsme už pro
 
 	a protože $\text{span}(B) \subseteq U$, tak:
 
-   ```math
-   \text{span } B \subseteq (\text{span } C)^\perp
-   ```
+   $$\text{span } B \subseteq (\text{span } C)^\perp$$
 
 	substitujeme
 	(už jsme dokázali $\text{span } C = V^\perp$):
 
-   ```math
-   V \subseteq (V^\perp)^\perp
-   ```
+   $$V \subseteq (V^\perp)^\perp$$
 
 ___
 
@@ -896,9 +878,7 @@ $$\mathbf x = \langle \mathbf x \mid \mathbf b_1 \rangle \mathbf b_1 + \dots + \
 		> > V tuto chvíli jsme ve skutečnosti ukázali i 2. z inkluzí, čili množina $C$ generuje ortogonální doplněk prostoru $V$.
 
 		> - že jo
-		>   ```math
-		>   \forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l
-		>   ```
+		>   $$\forall \mathbf w \in V^\perp: \quad \mathbf w =\langle \mathbf w \mid \mathbf c_1 \rangle \mathbf c_1 + \dots + \langle \mathbf w \mid \mathbf c_l \rangle \mathbf c_l$$
 ____
 
 > V příštích přednáškách se budeme zabývat maticemi, které se skalárním součinem úzce souvisejí. Těmto maticím se říká pozitivně definitní.

@@ -51,15 +51,11 @@ $$
 
 2. věta o determinantu součinu dvou matic. (6/12\)
 
-   ```math
-   \det(AB)=\det(A) \cdot \det(B)
-   ```
+   $$\det(AB)=\det(A) \cdot \det(B)$$
 
 3. věta o Laplaceově rozvoji determinantu. (8/10\)
 
-   ```math
-   \det(A^{n\times n})=\sum\limits^{n}_{j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})
-   ```
+   $$\det(A^{n\times n})=\sum\limits^{n}_{j=1}{a_{ij}(-1)^{i+j}\det(A^{ij}})$$
 
     $A^{ij}$ je podmatice získaná z $A$ odstraněním i-tého řádku a j-tého sloupce.
 
@@ -67,15 +63,11 @@ $$
 
 	$A_{i\to b}$ značí že i-tý sloupec nahradíme vektorem $b$
 
-   ```math
-   Ax=b \implies x_i = \frac{\det(A_{i \to b})}{\det(A)}
-   ```
+   $$Ax=b \implies x_i = \frac{\det(A_{i \to b})}{\det(A)}$$
 
 5. věta o adjungované matici. (8/10\)
 
-   ```math
-   A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\mathop{\mathrm{{adj}}}\nolimits(A)}{\det(A)}
-   ```
+   $$A \in T^{n\times n}, n\geq 2: A^{-1} = \frac{\mathop{\mathrm{{adj}}}\nolimits(A)}{\det(A)}$$
 
 6. větu o počtu koster grafu. (8/14\)
 

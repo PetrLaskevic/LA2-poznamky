@@ -50,21 +50,15 @@ Vždycky číslo $i$ v $a_i$ a $b_i$ odpovídá mocnině u $x$, a jak můžeme s
 		**<u>Důkaz $f_a$ je prostá</u>**
 		1. Definice prosté funkce:
 
-      ```math
-      \forall b, c \in M: (b \neq c \implies f_a(b) \neq f_a(c))
-      ```
+      $$\forall b, c \in M: (b \neq c \implies f_a(b) \neq f_a(c))$$
 
 		2. Důkaz sporem = tu definici, která je naším výrokem, negujeme. V téhle podobě je to pak definice "$`f_a`$ není prosté".
 
-      ```math
-      \exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))
-      ```
+      $$\exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))$$
 
 		3. Takže máme:
 
-      ```math
-      f_a \text{ není prosté} \iff \exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))
-      ```
+      $$f_a \text{ není prosté} \iff \exists b, c \in M: (b \neq c \land f_a(b) = f_a(c))$$
 		
 		Opřeme se o to $f_a \text{ není prosté}$, z čehož vyplývá, že
 		$b \neq  c$, a tedy př. $b > c$, a zároveň $f_a(b) = f_a(c)$
@@ -90,9 +84,7 @@ protože $f_a(x)$ těmi členy součinu jenom zamíchá, ale každý z nich tam 
 	1. dosadíme $f_a(x) = ax$
 	2. dáme $a$ před produkt
 	3. vydělíme rovnici
-       ```math
-       \prod_{x=1}^{p-1}x = a^{p-1} \prod_{x=1}^{p-1}x
-       ```
+       $$\prod_{x=1}^{p-1}x = a^{p-1} \prod_{x=1}^{p-1}x$$
        tím $\displaystyle\prod_{x=1}^{p-1}x$
 
 Zpátky k LA2:
