@@ -744,7 +744,9 @@ Poté jakoby za $x^i$ "dosadíme" $A^i$ (pomocí běžných operací), a poté a
 
 	Tu matici $M$ můžeme složit z víc matic, kde bude vždycky:
 	
-   $$x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \cr \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}$$
+   ```math
+   x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \cr \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}
+   ```
 
 	Viz ukázka:
 

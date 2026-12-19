@@ -72,7 +72,7 @@ To Gramova matice splňuje $\langle \mathbf u | \mathbf v \rangle = [ \mathbf v 
 
 Odvoďme si nejdřív obecný vzorec pro tento maticový součin:
 
-$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+$$\text{(řádek délky }n\text{)} \times (\text{matice } n \times n) \times (\text{sloupec délky }n)$$
 
 Označme si:
 - řádek délky $n$: $\mathbf d = (\bar{d}_1 \ \dots \ \bar{d}_n)$
@@ -82,7 +82,7 @@ Označme si:
 Součin
 
 
-$$(\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+$$(\text{matice } n \times n) \times (\text{sloupec délky }n)$$
 
 výsledek $B \mathbf c$ je vektor, $i$-tá složka je:
 
@@ -90,13 +90,17 @@ $$(B \mathbf c)_ {i} = \sum_{j=1}^n b_{i,j} \cdot c_j$$
 
 Tedy:
 
-$$B \mathbf c = \begin{pmatrix} (B \mathbf c)_ 1 \cr \vdots \cr (B \mathbf c)_ n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}$$
+```math
+B \mathbf c = \begin{pmatrix} (B \mathbf c)_ 1 \cr \vdots \cr (B \mathbf c)_ n \end{pmatrix} = \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix}
+```
 
 Součin
 
-$$\text{(řádek délky $n$)} \times (\text{matice } n \times n) \times (\text{sloupec délky $n$})$$
+$$\text{(řádek délky }n\text{)} \times (\text{matice } n \times n) \times (\text{sloupec délky }n)$$
 
-$$(\bar{d}_ 1 \ \dots \ \bar{d}_ n) \cdot \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix} = \bar{d}_ 1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_ n \sum_{j=1}^n b_{n,j} \cdot c_j$$
+```math
+(\bar{d}_ 1 \ \dots \ \bar{d}_ n) \cdot \begin{pmatrix} \displaystyle\sum_{j=1}^n b_{1,j} \cdot c_j \cr \vdots \cr \displaystyle\sum_{j=1}^n b_{n,j} \cdot c_j \end{pmatrix} = \bar{d}_ 1 \sum_{j=1}^n b_{1,j} \cdot c_j + \dots + \bar{d}_ n \sum_{j=1}^n b_{n,j} \cdot c_j
+```
 
 $$\bar{d}_ 1 \sum_{j=1}^n b_{1,j} \cdot c_j  + \dots + \bar{d}_ n \sum_{j=1}^n b_{n,j} \cdot c_j = \sum_{i=1}^n \left( \bar{d}_ i \sum_{j=1}^n b_{i,j} \cdot c_j \right)$$
 

@@ -602,7 +602,9 @@ A viz
 
 $R$ je $[id]_{B,E}$, proto "je složena z vhodných vlastních vektorů příslušných vlastním číslům", tj:
 
-$$R = [id]_ {B,E} = \begin{pmatrix} \vert & \vert \cr [\text{id}(\mathbf{b}_ 1)]_ E & [\text{id}(\mathbf{b}_ 2)]_ E \cr \vert & \vert \end{pmatrix}$$
+```math
+R = [id]_ {B,E} = \begin{pmatrix} \vert & \vert \cr [\text{id}(\mathbf{b}_ 1)]_ E & [\text{id}(\mathbf{b}_ 2)]_ E \cr \vert & \vert \end{pmatrix}
+```
 
 Tj. lineárně nezávislé vlastní vektory jsou sloupce $R$.
 
