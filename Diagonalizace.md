@@ -583,7 +583,7 @@ Vysvětlení ukázky
 
 </summary>
 
-> inverzní matice k této matici $`R`$ je rovna hermitovské transpozici $R$ (=$R$ je unitární), a dokonce v tomto konkrétním případě dostáváme tutéž matici
+> inverzní matice k této matici $`R`$ je rovna hermitovské transpozici $R$ (=$`R`$ je unitární), a dokonce v tomto konkrétním případě dostáváme tutéž matici
 
 **Jak vznikla, co je zač $R$:**
 
