@@ -620,13 +620,13 @@ a_{n1} & a_{n2} & a_{n3} & \dots & a_{nn}
 
 				tj. z tohoto součinu odvodíme pro algoritmus vzorečky pro výpočet prvků matice $U$, ale zároveň z nich můžeme vyjádřit prvky té původní matice $A$, když ji chceme spočítat, a naopak známe matici $U$:
 
-				```math
-				u_{ii} = \sqrt{a_{ii} - \sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}
-				```
+              ```math
+              u_{ii} = \sqrt{a_{ii} - \sum_{k=1}^{i-1} \overline{u_{ki} } u_{ki}}
+              ```
 
-				```math
-				u_{ij} = \frac{1}{u_{ii}} (a_{ij}- \sum_{k=1}^{i-1} \overline{u_{ki}}u_{kj})
-				```
+              ```math
+              u_{ij} = \frac{1}{u_{ii}} (a_{ij}- \sum_{k=1}^{i-1} \overline{u_{ki}}u_{kj})
+              ```
 
 				z těchto dvou rovnici si můžu hned odvodit $a_{ii}$, $a_{ij}$
 

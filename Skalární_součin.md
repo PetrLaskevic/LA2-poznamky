@@ -543,21 +543,21 @@ Jinými slovy:
 
 		Důvody (LA1):
 
-		```math
-		\dim(R_A) = \dim(S_A) = \operatorname{rank}(A) = \operatorname{rank}(A^T)
-		```
+      ```math
+      \dim(R_A) = \dim(S_A) = \operatorname{rank}(A) = \operatorname{rank}(A^T)
+      ```
 
 		---
 
-		```math
-		A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})
-		```
+      ```math
+      A \sim\sim A' \implies R_A = R_{A'} \implies \dim(R_A) = \dim(R_{A'})
+      ```
 
 		---
 
-		```math
-		\operatorname{rank}(A) = \operatorname{rank}(A')
-		```
+      ```math
+      \operatorname{rank}(A) = \operatorname{rank}(A')
+      ```
 
 		- elementární úpravy nemění dimenzi řádkového prostoru.	
 			- dimenze řádkového prostoru je rovna dimenzi sloupcového prostoru (protože př. $\det A = \det A^T$ - tedy buď obě jsou singulární (rank < n), anebo regulární (rank = n))
@@ -569,9 +569,9 @@ Jinými slovy:
 
 	V algoritmu Grama-Schmidta v každém kroku počítáme:
 
-	```math
-	\mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\| \mathbf c_i\|}
-	```
+  ```math
+  \mathbf c_i = \mathbf b_i - \sum_{j=1}^{i-1} \langle \mathbf b_i \mid \mathbf d_j \rangle \mathbf d_j \quad \text{a pak normalizujeme} \quad \mathbf d_i = \frac{\mathbf c_i}{\| \mathbf c_i\|}
+  ```
 
 	Protože jsou řádky matice 
 	$A$ lineárně nezávislé (matice je regulární), vektor 
@@ -850,16 +850,16 @@ Na tohle, aby to bylo zcela zřejmé, provedeme kus důkazu, který jsme už pro
 
 	a protože $\text{span}(B) \subseteq U$, tak:
 
-	```math
-	\text{span } B \subseteq (\text{span } C)^\perp
-	```
+   ```math
+   \text{span } B \subseteq (\text{span } C)^\perp
+   ```
 
 	substitujeme
 	(už jsme dokázali $\text{span } C = V^\perp$):
 
-	```math
-	V \subseteq (V^\perp)^\perp
-	```
+   ```math
+   V \subseteq (V^\perp)^\perp
+   ```
 
 ___
 

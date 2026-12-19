@@ -502,15 +502,15 @@ protože jsme si právě dokázali, že pro jakékoli obecné matice $A, B$ plat
 
 			> Permutace s **kladným znaménkem jsou sudé**:
 
-			```math
-			+1 = (-1)^{\operatorname{＃ inverzí}} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
-			```
+          ```math
+          +1 = (-1)^{\operatorname{＃ inverzí}} = (-1)^{i-1} \implies i -1 \text{ je sudé} \implies i \text{ je liché} \implies \text{ délka cyklu $i$ je lichá, tj. lichý cyklus}
+          ```
 
 			> Permutace s **záporným znaménkem jsou liché**
 
-			```math
-			-1 = (-1)^{\operatorname{\# inverzí}} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus}
-			```
+          ```math
+          -1 = (-1)^{\operatorname{\# inverzí}} = (-1)^{i-1} \implies i -1 \text{ je liché} \implies i \text{ je sudé} \implies \text{ délka cyklu $i$ je sudá, tj. sudý cyklus}
+          ```
 
 			**<u>Takže jsem odvodil to, podle čeho to napsal on:</u>**
 
@@ -863,9 +863,9 @@ $`\det \begin{pmatrix}{u} +{v} &{a} \\{w} +{x} &{b} \end{pmatrix} = \det \begin{
 
 	Laplaceova matice $L$ o rozměrech $n \times n$ je definována jako rozdíl:
 
-	```math
-	L = D - A
-	```
+  ```math
+  L = D - A
+  ```
 
 	Kde:
 

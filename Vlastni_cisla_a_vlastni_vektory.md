@@ -607,29 +607,29 @@ Označme $(x^n + b_{n-1} x^{n-1} + \dots + b_1 x + b_0)(-1)^n$ jako $P_n(x)$
 
 	Použijeme ten Laplaceův rozvoj podle 1. řádku:
 
-	```math
-	P_n(x) = -x(-1)^{1+1}P_{n-1}(x) + (-1)^n b_0
-	```
+   ```math
+   P_n(x) = -x(-1)^{1+1}P_{n-1}(x) + (-1)^n b_0
+   ```
 
 	A algebraickými úpravami do cíle:
 
-	```math
-	P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_{P_{n-1}(x)} + (-1)^n b_0
-	```
+   ```math
+   P_n(x) = -x \cdot \underbrace{(-1)^{n-1} (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1)}_{P_{n-1}(x)} + (-1)^n b_0
+   ```
 
 	Upravíme první část: $-x \cdot (-1)^{n-1} = (-1) \cdot (-1)^{n-1} \cdot x = (-1)^n \cdot x$.
 
-	```math
-	P_n(x) = (-1)^n \cdot x \cdot (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + (-1)^n b_0
-	```
+   ```math
+   P_n(x) = (-1)^n \cdot x \cdot (x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + (-1)^n b_0
+   ```
 
-	```math
-	P_n(x) = (-1)^n \left[ x(x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + b_0 \right]
-	```
+   ```math
+   P_n(x) = (-1)^n \left[ x(x^{n-1} + b_{n-1}x^{n-2} + \dots + b_1) + b_0 \right]
+   ```
 
-	```math
-	P_n(x) = (-1)^n (x^n + b_{n-1}x^{n-1} + \dots + b_1x + b_0)
-	```
+   ```math
+   P_n(x) = (-1)^n (x^n + b_{n-1}x^{n-1} + \dots + b_1x + b_0)
+   ```
 
 	________
 
@@ -770,9 +770,9 @@ Poté jakoby za $x^i$ "dosadíme" $A^i$ (pomocí běžných operací), a poté a
 
 	Tu matici $M$ můžeme složit z víc matic, kde bude vždycky:
 	
-	```math
-	x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \\ \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}
-	```
+   ```math
+   x^i \cdot \begin{pmatrix}{\text{matice koeficientů}} \\ \text{ kde, a kolikrát se  vyskytuje } x^i\end{pmatrix}
+   ```
 
 	Viz ukázka:
 
@@ -816,10 +816,10 @@ V prezentaci to napsal trochu komplikovaněji, ale je to to samé
 		- tenhle argument jenom pro regulární matice, kdežto tady se $A^0 = I_n$ tak definuje pro všechny - aby př. to tady v tom důkazu vycházelo
 	
 	- **znění téhle Cayley-Hamiltonovy věty**, to $b_0 I$ v něm:
-	  ```math
-	  b_n A^n + b_{n-1} A^{n-1} + \dots + b_1 A^1 + b_0 I = 0
-	  ``` 
-	  je analogie k předchozímu zápisu polynomu $\sum_{i=0}^n b_i x^i$, kde $b_0 x^0$ byl roven $b_0$ (viz diskuze, co je $0^0$, je to zde $1$ )
+      ```math
+      b_n A^n + b_{n-1} A^{n-1} + \dots + b_1 A^1 + b_0 I = 0
+      ``` 
+      je analogie k předchozímu zápisu polynomu $\sum_{i=0}^n b_i x^i$, kde $b_0 x^0$ byl roven $b_0$ (viz diskuze, co je $0^0$, je to zde $1$ )
 	- forward ref, dávalo by to smysl i protože: $A^k = R D^k R^{-1}$ aby platilo pro $k=0$: $A^0 = R D^0 R^{-1} = R \cdot I \cdot R^{-1} = R \cdot R^{-1} = I$ (Protože u diagonální matice 
 $D$ jsou na diagonále čísla, a pro ně platí 
 $d_{ii}^0 = 1$, což z 

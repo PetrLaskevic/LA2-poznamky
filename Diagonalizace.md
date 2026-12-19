@@ -300,9 +300,9 @@ Důkaz:
 	$C$: Jak zapíšeme $\lambda_1 \mathbf v_1$ pomocí vektorů 
 	$\mathbf v_1, \mathbf v_2, \dots, \mathbf v_n$?
 
-	```math
-	\lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n
-	```
+   ```math
+   \lambda_1 \mathbf v_1 = \lambda_1 \cdot \mathbf v_1 + 0 \cdot \mathbf v_2 + \dots + 0 \cdot \mathbf v_n
+   ```
 
 	První sloupec 
 	$D$: Jsou to právě ty koeficienty: 
