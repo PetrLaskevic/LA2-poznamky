@@ -1,5 +1,7 @@
 # Poznámky k LA2
 
+Přesunuto na [můj web](https://github.com/PetrLaskevic/petrlaskevic.github.io), zde je archivní verze (pro ty, komu jsem dříve poslal odkaz sem).
+
 Struktura kopíruje pořadí videí na [stránkách](https://kam.mff.cuni.cz/~fiala/LA2/) prof. Fialy:
 <details>
 <summary>Zkopírovaný seznam jeho videí</summary>
